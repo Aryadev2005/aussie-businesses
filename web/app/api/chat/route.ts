@@ -1,4 +1,5 @@
 import { generateText } from "ai";
+import { chatModel, chatProvider } from "@/lib/model";
 import { getBusiness, keywordAnswer, type Business } from "@/lib/businesses";
 
 export const runtime = "nodejs";
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
   // On Vercel, AI Gateway authenticates per request (OIDC), so just try it and fall back on any error.
   try {
     const { text } = await generateText({
-      model: process.env.CHAT_MODEL || "openai/gpt-4o-mini",
+      model: chatModel(),
       system: systemPrompt(b),
       messages,
       maxOutputTokens: 300,

@@ -1,4 +1,5 @@
 import { generateText } from "ai";
+import { chatModel, chatProvider } from "@/lib/model";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -7,12 +8,12 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   try {
     const { text } = await generateText({
-      model: process.env.CHAT_MODEL || "openai/gpt-4o-mini",
+      model: chatModel(),
       prompt: "Reply with the single word: ok",
       maxOutputTokens: 5,
     });
-    return Response.json({ ai: "on", reply: text.trim() });
+    return Response.json({ ai: "on", provider: chatProvider(), reply: text.trim() });
   } catch (err) {
-    return Response.json({ ai: "error", reason: String((err as Error)?.message ?? err).slice(0, 300) });
+    return Response.json({ ai: "error", provider: chatProvider(), reason: String((err as Error)?.message ?? err).slice(0, 300) });
   }
 }
