@@ -7,7 +7,7 @@ import { google } from "@ai-sdk/google";
  */
 export function chatModel() {
   if (process.env.GOOGLE_GENERATIVE_AI_API_KEY) {
-    return google(process.env.GEMINI_MODEL || "gemini-2.5-flash");
+    return google(process.env.GEMINI_MODEL || "gemini-3.5-flash-lite");
   }
   return process.env.CHAT_MODEL || "openai/gpt-4o-mini";
 }
