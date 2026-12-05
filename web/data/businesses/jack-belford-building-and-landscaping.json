@@ -1,0 +1,40 @@
+{
+  "slug": "jack-belford-building-and-landscaping",
+  "name": "Jack Belford Building and Landscaping",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Brisbane",
+  "address": "10 MacKenzie St, Ormiston QLD 4160",
+  "phone": "0402 707 743",
+  "website": "https://jackbelford.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 10,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Jack Belford Building and Landscaping. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "planting"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Jack Belford Building and Landscaping \u2014 Project Enquiry",
+    "headings": [
+      "Let's create a space you'll love to live in.",
+      "Tell us about your project",
+      "Direct Contact",
+      "What Happens Next",
+      "Credentials"
+    ],
+    "text": "Jack Belford Building and Landscaping \u2014 Project Enquiry info@jackbelford.com.au Enquire Now Project Enquiry Let's create a space you'll love to live in. High-end landscape design and construction across Brisbane and the Sunshine Coast \u2014 combining timber, steel, and planting to create outdoor spaces that bring nature home. Design Concept & documentation Build Earthworks & construction Landscape Hardscape & softscape Maintain Tailored ongoing care Start here Tell us about your project and we'll arrange a site visit \u2014 no obligation, no pressure. Every good garden starts with a conversation. Our Philosophy We create natural, welcoming landscapes that extend the home into the outdoors. Our gardens inspire people to step outside, connect with nature, and feel truly at home . Together we design, install and maintain spaces that remain as beautiful as the day they were brought to life. Design Consultation Tell us about your project Fields marked * are required. We respond within 1\u20132 business days. Direct Contact info@jackbelford.com.au Brisbane & Sunshine Coast, QLD What Happens Next We review your enquiry and respond within 1\u20132 business days. We arrange a complimentary site visit at a time that suits you. We discuss your vision, your investment range, and how we can help. If we're the right fit, we provide a tailored proposal. Credentials Qualified. Licensed. Trusted. QBCC Licensed Builder 15456251 ABN 51 677 874 912 Bachelor of Urban & Environmental Planning Qualified Carpenter Qualified Structural Landscaper Certificate III in Horticulture Master Builders Queensland Member Landscape Queensland Member Fully licensed & insured We take on a limited number of projects each year to ensure every client receives our full attention. \u00a9 Jack Belford Building and Landscaping. All rights reserved."
+  }
+}

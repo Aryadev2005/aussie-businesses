@@ -1,0 +1,46 @@
+{
+  "slug": "tkm-heating-and-cooling",
+  "name": "TKM Heating and Cooling",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "2 Frederic Dr, Ringwood VIC 3134",
+  "phone": "0412 118 740",
+  "website": "http://tkmheatingandcooling.com.au/",
+  "ownerFirstName": "Tom",
+  "rating": 5.0,
+  "reviews": 67,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Tom from TKM Heating and Cooling. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "ducted",
+    "reverse cycle",
+    "evaporative",
+    "installation",
+    "service",
+    "repair"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "TKM Heating and Cooling Pty Ltd",
+    "headings": [
+      "Complete Home Comfort, All Year Round",
+      "About Us",
+      "Reviews",
+      "Social",
+      "Contact Us"
+    ],
+    "text": "TKM Heating and Cooling Pty Ltd Home Gas ducted heating Ducted Reverse Cycle Evaporative cooling Split system Gas and water lines Duct fixing and repair Complete Home Comfort, All Year Round About Us Reliable and Professional TKM Heating and Cooling Pty LTD prides itself on providing a quality service at a reasonable price. With over 10 years experience in the plumbing industry, you can be assured of a quality installation from a fully licensed plumber. All completed work will be issued with a compliance certificate from the Victorian Building Authority (VBA). Individualised heating and cooling options We strive to provide heating and cooling solutions to suit any home. Our services include: gas ducted heating ducted reverse cycle (VEU rebates) evaporative cooling split systems upgrade gas and water lines duct fixing and repair Customer Satisfaction Guaranteed We proudly serve residential clients across Melbourne, offering a range of options to suit every budget. By combining high-quality parts and equipment with our commitment to exceptional workmanship, we deliver reliable service you can trust. Reviews Social Contact Us TKM Heating and Cooling Pty Ltd 0412 118 740 tom@tkmheatingandcooling.com.au Copyright \u00a9 2026 TKM Heating and Cooling Pty Ltd All Rights Reserved. Powered by"
+  }
+}

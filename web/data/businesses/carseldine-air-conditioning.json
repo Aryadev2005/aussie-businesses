@@ -1,0 +1,37 @@
+{
+  "slug": "carseldine-air-conditioning",
+  "name": "Carseldine Air Conditioning",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Brisbane",
+  "address": "993 S Pine Rd, Everton Hills QLD 4053",
+  "phone": "(07) 3855 5566",
+  "website": "http://www.carseldineair.com.au/",
+  "ownerFirstName": "",
+  "rating": 3.8,
+  "reviews": 62,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Carseldine Air Conditioning. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "service",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Carseldine Air Conditioning | CAC Mechanical Services",
+    "headings": [
+      "Carseldine Air Conditioning"
+    ],
+    "text": "Carseldine Air Conditioning | CAC Mechanical Services Carseldine Air Conditioning CAC Mechanical Services Our new website is on its way We're building a new site to showcase our commercial mechanical services, design & construct, and service & maintenance work across Queensland. In the meantime, our team is here to help. (07) 3855 5566 info@carseldineair.com.au 993 South Pine Road, Everton Hills QLD 4053 Carseldine Air Conditioning Pty Ltd \u00b7 ABN 26 082 563 193 QBCC Lic. 1015522 \u00b7 Electrical Contractors Lic. 74981 \u00b7 Refrigerant Trading Lic. AU02272 Terms of Trade"
+  }
+}

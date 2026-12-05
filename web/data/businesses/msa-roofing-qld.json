@@ -1,0 +1,37 @@
+{
+  "slug": "msa-roofing-qld",
+  "name": "MSA Roofing QLD",
+  "niche": "roofer",
+  "nicheLabel": "roofing",
+  "city": "Brisbane",
+  "address": "28 Burke St, Capalaba QLD 4157",
+  "phone": "0423 927 113",
+  "website": "http://msaroofingqld.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 8,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Roof & Gutter Check",
+    "deal": "a full roof inspection plus gutter clean for $199 (normally $320)",
+    "hook": "catch cracked tiles and blocked gutters before the winter rain"
+  },
+  "sms": "Hi {first_name}, it's MSA Roofing QLD. Catch cracked tiles and blocked gutters before the winter rain. For past customers we're doing a full roof inspection plus gutter clean for $199 (normally $320). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 600,
+  "services": [],
+  "suggestedQuestions": [
+    "Can you check a leak this week?",
+    "Do you do Colorbond roofs?",
+    "How much is a roof restoration?"
+  ],
+  "knowledge": {
+    "title": "MSA ROOFING QLD",
+    "headings": [
+      "Your local roofing specialists",
+      "MSA ROOFING QLD.",
+      "Contact Us",
+      "MSA ROOFING QLD."
+    ],
+    "text": "MSA ROOFING QLD 0 Skip to Content MSA ROOFING QLD Get a Quote Contact Open Menu Close Menu Open Menu Close Menu MSA ROOFING QLD Get a Quote Contact Get a Quote Contact Your local roofing specialists MSA ROOFING QLD. Contact: 0423927113 ABN: 97 430 156 425 Mark Howard Smith-QBCC License 057384 Contact: 0423927113 Not affiliated with MSA Roofing in Victoria. Contact \u2014 MSA ROOFING QLD 0 Skip to Content MSA ROOFING QLD Get a Quote Contact Open Menu Close Menu Open Menu Close Menu MSA ROOFING QLD Get a Quote Contact Get a Quote Contact Contact Us Please Contact us via email-msaroofing@gmail.com Phone- 0423927113 MSA ROOFING QLD. Contact: 0423927113 ABN: 97 430 156 425 Mark Howard Smith-QBCC License 057384 Contact: 0423927113 Not affiliated with MSA Roofing in Victoria."
+  }
+}

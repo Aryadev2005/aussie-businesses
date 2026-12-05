@@ -1,0 +1,44 @@
+{
+  "slug": "climacool",
+  "name": "Climacool",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Brisbane",
+  "address": "Unit 3/51 Riverside Pl, Morningside QLD 4170",
+  "phone": "1300 113 787",
+  "website": "http://climacoolair.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 221,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Climacool. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "ducted",
+    "installation",
+    "service",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Climacool Air Conditioning \u2013 Brisbane Air Conditioning",
+    "headings": [
+      "GET COOL. STAY COOL.",
+      "Whether it\u2019s a new system or problems with an old one, we\u2019ve got the experience and know-how to get it done right.",
+      "Whatever your problem, we can help.",
+      "Service and installations without fuss",
+      "Get A Quote"
+    ],
+    "text": "Climacool Air Conditioning \u2013 Brisbane Air Conditioning Skip to content HOME SALES & INSTALLATION SERVICE & MAINTENANCE GET QUOTE CALL NOW Loading... GET COOL. STAY COOL. Whether it\u2019s a new system or problems with an old one, we\u2019ve got the experience and know-how to get it done right. Service & Maintenance Sales & Installation Home admin 2017-08-30T23:50:08+00:00 Whatever your problem, we can help. Domestic or commercial, new installations or service work, if you need it, Climacool has got it covered. Service and installations without fuss At Climacool, your problem is our problem. Working together, we\u2019ll find the best systems and solutions to get you up and running, or just back on your feet. We\u2019ve lived by our motto, \u201cQuality is our signature\u201d, for the 20 years we\u2019ve been in the air conditioning business. Thanks to this focus, our expert team of technicians have brought our quality workmanship right across South East Queensland. We\u2019ve left behind a trail of satisfied customers and long term commercial relationships. Get A Quote Let us know how we can help using the form below, and we\u2019ll get back to you as soon as possible. For all of your air conditioning requirements whether it be service work or new installations, domestic or commercial projects Climacool can help you. Our reputation for a high quality of work teamed with our focus on customer satisfaction has resulted in more than 20 years of supplying satisfied customers. AIR CONDITIONING SERVICES Domestic and Commercial Service and Maintenance Sales and Installation Ducted Air Conditioners Split System Air Conditioners Find us on Facebook CONTACT US TODAY PO Box 78 Morningside QLD 4170 1300 11 37 87 info@climacoolair.com.au Monday - Friday: 9:00 AM - 6:00 PM CERTIFICATIONS QBCC \u2013 1145425 ARC \u2013 AU23524 Electrical Contractor Licence No 86061 COPYRIGHT | ALL RIGHTS RESERVED | TERMS & CONDITIONS | WEBSITE BY RMA Facebook Email"
+  }
+}

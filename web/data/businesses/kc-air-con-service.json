@@ -1,0 +1,47 @@
+{
+  "slug": "kc-air-con-service",
+  "name": "KC Air Con Service",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Brisbane",
+  "address": "Grice Cres, Ningi QLD 4511",
+  "phone": "0431 242 142",
+  "website": "https://www.kcairconservice.com/",
+  "ownerFirstName": "",
+  "rating": 4.8,
+  "reviews": 17,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's KC Air Con Service. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "installation",
+    "service",
+    "repair"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Air Con | Kc Air Con Service | Ningi",
+    "headings": [
+      "KC AIR CON SERVICE",
+      "SERVICES WE OFFER",
+      "A/C Split System Installation",
+      "A/C Servicing",
+      "A/C Diagnosis & Repair",
+      "A/C Hydrocleans",
+      "MORE ABOUT US",
+      "HOURS OF OPERATION",
+      "CONTACT US"
+    ],
+    "text": "Air Con | Kc Air Con Service | Ningi top of page Home About Brands Contact More Use tab to navigate through the menu items. KC AIR CON SERVICE Our Experience is your Peace of Mind Interior Design press to zoom Air Conditioner Grid press to zoom Standing Air Conditioner press to zoom Interior Design press to zoom SERVICES WE OFFER A/C Split System Installation A/C Servicing A/C Diagnosis & Repair A/C Hydrocleans MORE ABOUT US Fully Qualified Refrigeration Technician Over 15 years experience in the trade Small family business Fully Insured - License #L038773 ABN - 63410778950 AU58209 HOURS OF OPERATION Open for Business Mon - Fri: 7am - 3pm \u200b\u200bSaturday: By Appt only \u200bSunday: Closed CONTACT US Ningi QLD 4511, Australia kcairconservice@hotmail.com 0431 242 142 kcairconservice@hotmail.com \u00a92023 by KC Air Con Service. Proudly created with Wix.com bottom of page"
+  }
+}

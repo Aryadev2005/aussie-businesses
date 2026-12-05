@@ -1,0 +1,55 @@
+{
+  "slug": "blowair",
+  "name": "Blowair",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Factory 1/210 Boundary Rd, Braeside VIC 3195",
+  "phone": "(03) 9555 4711",
+  "website": "http://www.blowair.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 117,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Blowair. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "ducted",
+    "reverse cycle",
+    "evaporative",
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "home - Blowair",
+    "headings": [
+      "WE OFFER",
+      "service, breakdown, repair, installation",
+      "gas ducted heater, split system, hot water unit, hydronic heater, gas compliance check",
+      "gas log fire, space heater, evaporative cooler, ducted refrigeration & ducted reverse cycle",
+      "(03) 9555 4711 , admin@blowair.com.au",
+      "",
+      "about us",
+      "commercial installation",
+      "domestic installation",
+      "service and maintenance",
+      "contact us",
+      "Blowair",
+      "Get in touch"
+    ],
+    "text": "home - Blowair about us commercial domestic maintenance contact home admin@blowair 2023-03-31T09:39:15+10:00 WE OFFER service, breakdown, repair, installation gas ducted heater, split system, hot water unit, hydronic heater, gas compliance check gas log fire, space heater, evaporative cooler, ducted refrigeration & ducted reverse cycle (03) 9555 4711 , admin@blowair.com.au about us Blowair Heating and Cooling is a family owned business offering first class and friendly installation and servicing of cooling and heating systems for both residential and commercial customers in Melbourne. When you deal with Blowair, you are ensured of quality workmanship as our courteous and professional tradesman have been installing residential and commercial cooling and heating systems since 1998. We offer our customers a 100 per cent satisfaction guarantee on all installation work and service agreements. Contact us today and one of our experienced staff will assist you with the best options available to you for the installation and maintenance of cost effective cooling and heating systems for your home, office or factory. commercial installation Blowair\u2019s commercial division is dedicated to quality, performance and reliability. Our installation team can advise your business on the best systems to suit your office, showroom or factory and our cooling and heating solutions will help you create a working environment to boost moral and improve productivity. With all Blowair offerings, energy efficiency is a priority. Our installations and maintenance agreements are designed to help maximise the investment you have made in your business cooling and heating systems. Give Blowair a call today and we will arrange for a \u2018no obligation\u2019 free consultation and advise you on the best cooling and heating systems available to suit your business. domestic installation Installing a cooling and heating system in your home is an investment in lifestyle. At Blowair we know there is nothing worse than trying to cook, tackle homework or sleep during the summer months when the temperature rises. Winter mornings and evenings also aren\u2019t much fun when the family is \u2018freezing\u2019. The solution: don\u2019t wait until it\u2019s too late. Give Blowair a call today and we will arrange for a \u2018no obligation\u2019 free consultation and advise you on the best cooling and heating systems available to suit your home and family. service and maintenance Your new cooling and heating system is an investment in your family\u2019s lifestyle. At work, office productivity depends on a trouble-free and dependable system. Like your motor vehicle, cooling and heating systems need a regular check up to ensure peak performance and cost effective operation. At Blowair, we offer our customers a 100 percent satisfaction guarantee when we are called in to maintain your residential or commercial heating and cooling system. Service includes: Ensure that all indoor and outdoor units are correctly aligned for optimum performance. Clean or replace return air filters to maximise the efficiency of the unit. Filters are cleaned by pressured water or vacuum. Check and tighten all electrical terminal connections and test current draw. Check all motor bearings for noise and movement. Inspect and clean condensation drains and evaporator pumps. Test refrigeration levels on both cooling and heating units for efficient operation. contact us Blowair Factory 1, 210 Boundary Road, Braeside, VIC, 3195 p. (03) 9555 4711 e. admin@blowair.com.au Blowair Au no 31474 Get in touch Copyright Blowair | Website design edit media"
+  }
+}

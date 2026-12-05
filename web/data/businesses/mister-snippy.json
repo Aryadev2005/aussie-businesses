@@ -1,0 +1,45 @@
+{
+  "slug": "mister-snippy",
+  "name": "Mister snippy",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "1B Pearl St, Hurstville NSW 2220",
+  "phone": "0414 145 645",
+  "website": "https://mistersnippy.wixsite.com/website",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 57,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Mister snippy. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "hedge"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Home | Mister Snippy The Gardener",
+    "headings": [
+      "Welcome to our green world",
+      "More About Us",
+      "Our Services",
+      "Lawn Mowing",
+      "Our Testimonials",
+      "Effi Gastelaars",
+      "Clients",
+      "Get a Quote",
+      "Contact Us"
+    ],
+    "text": "Home | Mister Snippy The Gardener top of page Mister Snippy The Gardener info@mistersnippy.work Get a Quote Welcome to our green world Where lush lawns meet meticulous care We take pride in transforming your outdoor space into a pristine oasis. With our professional lawn mowing services, we ensure that every blade of grass is perfectly manicured, giving your property a polished and well-maintained look. Discover the joy of a pristine lawn without the hassle. Let us handle the mowing, so you can relish the beauty of your green haven hassle-free. Your dream lawn is just a click away. Get in Touch Home: Welcome More About Us Reliable Gardening Service Over the years, we\u2019ve learned that great service begins and ends with experienced and friendly professionals. We believe that our business is the best in the area because we work fast and we guarantee that we will take the best care of your yard and garden. Mister Snippy tends to finish each work on schedule, with the highest level of quality and precision. We offer competitive rates and customer satisfaction, we\u2019re always striving to meet and exceed expectations. \u200b We provide free quotes on site and we respond professionally to every customer needs. We operate in the Southern and Eastern suburbs of Sydney (St George area, Sutherland Shire) Our Google Reviews are proof that our customers are always satisfied with our work. Home: About Our Services Home: Services Lawn Mowing Our Testimonials Satisfied Clients Home: Testimonials Effi Gastelaars Peco was a pleasure to deal with when he completed work on my garden. He was originally hired to cut my hedges, but after seeing his work, I promptly hired him to landscape my front yard. He was professional, efficient and took pride in his work. He always checked in with me to ensure I was satisfied at every stage of the project. Clients Valued Partnerships Home: Clients Get a Quote Leave your details below and we will get back to you! Home: Price Quote Contact Us Have questions, comments or requests? Feel free to reach out, we\u2019d love to hear from you. You can call us or book online. info@mistersnippy.work 0414 145 645 Home: Contact Mister Snippy bottom of page"
+  }
+}

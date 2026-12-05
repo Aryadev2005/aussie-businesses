@@ -1,0 +1,49 @@
+{
+  "slug": "jd-air-service",
+  "name": "JD Air Service",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Unit 2/3 Ashley St, Wantirna VIC 3152",
+  "phone": "0433 554 632",
+  "website": "https://tradehq.com.au/jdairservice",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's JD Air Service. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "JD AIR SERVICE - HVAC and Refrigeration Experts in Wantirna",
+    "headings": [
+      "JD AIR SERVICE",
+      "HVAC and Refrigeration Experts in Wantirna",
+      "Testimonials",
+      "Our services",
+      "Installation",
+      "Upgrades",
+      "Maintenance",
+      "Repairs",
+      "Contact us",
+      "Our work",
+      "How can we help?"
+    ],
+    "text": "JD AIR SERVICE - HVAC and Refrigeration Experts in Wantirna JD AIR SERVICE Home Testimonials Services Contact us Our work HVAC and Refrigeration Experts in Wantirna JD AIR SERVICE are committed to offering reliable, high quality services to meet the needs of our residential and commercial customers. Get in touch Testimonials Take a look at what customers say about JD AIR SERVICE Emma Wilson Residential customer The team at JD AIR SERVICE were extremely professional and easy to work with. They helped us make good, informed decisions during our renovation. Alan McDonald Domestic We needed a faulty old thermostat to be replaced just prior to Xmas. Jason fitted us in at short notice at that busy time, did an excellent job, worked late into the evening to complete it, very reasonable pricing. He even kept me informed when he was going to arrive. Can\u00e2\u0080\u0099t compliment him enough how Previous Next Our services Installation Get help choosing the right heating, ventilation and/or air conditioning system and ensure high quality, reliable installation. Upgrades Get improved control, comfort and efficiency by upgrading your existing systems. Maintenance Avoid the pain and cost of problems by keeping your systems up to date and well maintained. Repairs Problems can happen at any time, make sure your repairs are made quickly and effectively. Contact us Wantirna VIC, Australia jdairservice@gmail.com +61433554632 Our work Previous Next There was an error sending your enquiry. Please try again later. How can we help? Please fill in the form to help us understand what you need. We will get back to you as soon as possible. Sending Loading... Enquiry sent Close jdairservice@gmail.com +61433554632 Wantirna VIC, Australia \u00a9 Powered by Tradify HVAC and Refrigeration Management Software"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "ml-air-conditioning",
+  "name": "ML Air Conditioning",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Ste 2 Factory 11/33 Milgate Dr, Mornington VIC 3931",
+  "phone": "0401 547 937",
+  "website": "http://www.mlairconditioning.com.au/",
+  "ownerFirstName": "Michael",
+  "rating": 5.0,
+  "reviews": 18,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Michael from ML Air Conditioning. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "ducted",
+    "installation",
+    "service",
+    "repair",
+    "daikin",
+    "mitsubishi",
+    "fujitsu",
+    "panasonic",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "ML Air Conditioning - Mornington Peninsula",
+    "headings": [
+      "ML Air Conditioning",
+      "Our Services",
+      "About ML Air Conditioning",
+      "Contact us.",
+      "What People Are Saying",
+      "Contact ML Air Conditioning",
+      "0401547937",
+      "Contact us."
+    ],
+    "text": "ML Air Conditioning - Mornington Peninsula 0 Skip to Content Contact Us Form Contact ML Air Conditioning Open Menu Close Menu Contact Us Form Contact ML Air Conditioning Open Menu Close Menu Contact Us Form Contact ML Air Conditioning ML Air Conditioning Heating and Cooling specialist servicing domestic and commercial properties on the Mornington Peninsula and Melbourne. Our Services Supply and Install Split Systems, Multi-head Split Systems, Add On Cooling, Ducted Refrigeration and all new products that hit the market in new homes, renovations or upgrading your heating and cooling. Repair and Maintenance We repair and maintain all brands locally and across Mornington Peninsula (Mornington, Mount Eliza, Mount Martha, Dromana, Rosebud and all the way down to Sorrento) as well as Bayside area (Frankston etc). General servicing of indoor and outdoor units. Brands include; Mitsubishi Electric, Mitsubishi Heavy Industries, Fujitsu, Panasonic, Rinnai, Temperzone, Daikin and more. Qualifications Certificate III in Air Conditioning and Refrigeration (UEE32220), SAM4Schools Qualified, Set up for Victorian Energy Upgrade Scheme and Victorian Appreciation Award About ML Air Conditioning ML Air Conditioning is a Mornington Peninsula based Heating and Cooling business. We specialize in both domestic and commercial installation and repairs. ML Air Conditioning owner Michael Looker has been working in the Air Conditioning business for since 2008. A qualified Refrigeration Mechanic who holds all current licenses. A local Mount Martha Dad to 3 boys, who spends his weekends between Basketball, Football, camping and running. Please feel free to call Michael to discuss your home, business, or school needs. Contact us. Michael Looker michael@mlairconditioning.com.au 0401 547 937 Suite 2 Factory 11/33 Milgate Dr Mornington VIC 3931 What People Are Saying Read more reviews on Google here. Michael was recommended to me and I'm so glad I went with him. He arrived when he said he would. Managed to find the root cause of the problem and got it sorted. Can't be happier with the work and fair pricing. Highly Recommend him. \u2014 Arthur via Google Reviews - 5 Stars Fantastic service! Michael fixed our AC so fast on this hot day, so grateful! Very efficient, explained the issue, answered my questions, gave advice regarding servicing etc. and all at a reasonable price. Highly recommend! \u2014David via Google Reviews - 5 Stars I can highly recommend Michael. He did a great job servicing our split system. He is a good communicator, courteous, clean and trustworthy. He arrived when he said he would ! Good value for money. Thanks Michael \u2014 William via Google Reviews - 5 Stars Contact ML Air Conditioning 0401547937 Made with Squarespace ML Air Conditioning 0 Contact us. Michael Looker mlairconditioning@hotmail.com 0401 547 937 Suite 2 Factory 11/33 Milgate Drive, Mornington 3931 VIC"
+  }
+}

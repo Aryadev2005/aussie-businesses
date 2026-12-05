@@ -1,0 +1,46 @@
+{
+  "slug": "mcpherson-heating-cooling-surf-coast",
+  "name": "McPherson Heating & Cooling Surf Coast",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Grinders Ave, Torquay VIC 3228",
+  "phone": "0499 093 980",
+  "website": "https://mcphersonsurfcoast.com.au/",
+  "ownerFirstName": "Jason",
+  "rating": 5.0,
+  "reviews": 14,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Jason from McPherson Heating & Cooling Surf Coast. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "split system",
+    "reverse cycle",
+    "installation",
+    "mitsubishi",
+    "fujitsu"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Split System Heating & Cooling - Geelong, Torquay & the Surf Coast",
+    "headings": [
+      "YOUR LOCAL SURF COAST HEATING & COOLING SUPPLIER",
+      "GET IN TOUCH",
+      "Landlords",
+      "Split Systems",
+      "supply and install split system air conditioners",
+      "Servicing all areas surf coast and greater geelong region",
+      "decommission gas heating for split system install"
+    ],
+    "text": "Split System Heating & Cooling - Geelong, Torquay & the Surf Coast 0499 093 980 YOUR LOCAL SURF COAST HEATING & COOLING SUPPLIER split system sales & installation GET IN TOUCH Require split system supply or installation? Send us a message today and well get back to you as soon as possible. Landlords Gas Heater decommissions and Split System Installations available. talk to us today Split Systems Mitsubishi AS 9kw $ 3499 Whether you want to escape the heat or create it, the Mitsubishi Electric MSZ-AS 9.0kW Reverse Cycle Split System Air Conditioner helps resonate a more relaxing ambience for your living space. Mitsubishi 6kw 7.1kw 7.8kw $ 2199 $ 2299 $ 2999 With a special, square-lined design and a host of energy-saving features, the Mitsubishi Electric MSZ-AP Reverse Cycle Split System Air Conditioner is a great choice for keeping yourself comfortable during humid summer days or chilly winter evenings. Mitsubishi 2.5kw 3.5kw 5kw $ 1099 $ 1299 $ 1647 With a special, square-lined design and a host of energy-saving features, the Mitsubishi Electric MSZ-AP Reverse Cycle Split System Air Conditioner is a great choice for keeping yourself comfortable during humid summer days or chilly winter evenings. Fujitsu (KMTC) 8.5kw 9.4kw $ 2899 $ 3199 Whether you want to escape the heat or create a warm environment, the Fujitsu Lifestyle Range KMTC Reverse Cycle Split System Air Conditioner helps maintain a comfortable ambience for the family home. Fujitsu (KMTD) 5kw 7.1kw $ 1899 $ 2299 Whether you want to escape the heat or create a warm environment, the Fujitsu Lifestyle Range KMTC Reverse Cycle Split System Air Conditioner helps maintain a comfortable ambience for the family home. Fujitsu (KMTC) 2.5kw 3.5kw $ 1059 $ 1259 Whether you want to escape the heat or create a warm environment, the Fujitsu Lifestyle Range KMTC Reverse Cycle Split System Air Conditioner helps maintain a comfortable ambience for the family home. supply and install split system air conditioners Servicing all areas surf coast and greater geelong region decommission gas heating for split system install McPherson Heating & Cooling Surf Coast is a family-owned company that have over 25 years of experience installing throughout the region. \ue090 0499 093 980 \uf1d8 jason@mcphersonsurfcoast.com.au"
+  }
+}

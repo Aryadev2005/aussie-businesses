@@ -5,8 +5,6 @@ export const dynamic = "force-dynamic";
 
 /** GET /api/health -> tells you whether the chatbot's AI is live or on the backup mode. */
 export async function GET() {
-  const hasGateway = !!process.env.AI_GATEWAY_API_KEY || !!process.env.VERCEL_OIDC_TOKEN;
-  if (!hasGateway) return Response.json({ ai: "off", reason: "no AI Gateway credentials in this deployment" });
   try {
     const { text } = await generateText({
       model: process.env.CHAT_MODEL || "openai/gpt-4o-mini",

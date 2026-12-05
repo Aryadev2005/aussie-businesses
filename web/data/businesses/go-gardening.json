@@ -1,0 +1,43 @@
+{
+  "slug": "go-gardening",
+  "name": "Go Gardening",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "11 Smith St, Chatswood NSW 2067",
+  "phone": "(02) 9882 3400",
+  "website": "http://www.gogardening.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.1,
+  "reviews": 9,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Go Gardening. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "tree"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Go Gardening - Home",
+    "headings": [
+      "Go Gardening - Landscape design, construction and maintenance",
+      "Go Gardening",
+      "Go Gardening - Landscape design, construction and maintenance",
+      "About Us",
+      "Go Gardening - Landscape design, construction and maintenance",
+      "Contact Us",
+      "Go Gardening - Landscape design, construction and maintenance",
+      "Services"
+    ],
+    "text": "Go Gardening - Home Home About Us Services Contact Us Gallery/Portfolio Go Gardening - Landscape design, construction and maintenance Go Gardening Based on the lower North Shore at Chatswood, Go Gardening provides landscape design, construction and maintenance services to both residential and commercial properties in the Sydney area. We also have an office located at Morisset, offering landscape maintenance services in the Hunter region. POSITION VACANT.... For job prospects please email your resume and a cover note to admin@gogardening.com.au PLANTS..... Need plants for your landscape project, visit our wholesale nursery website WATAGAN NURSERY to see our range of plants. Copyright 2010 Go Gardening. All Rights Reserved. Web Design by AUDIGITAL Go Gardening - About Us Home About Us Services Contact Us Gallery/Portfolio Go Gardening - Landscape design, construction and maintenance About Us Go Gardening is a family run business that was established in 1984. Based on the lower North Shore, we have been providing landscape design, construction and maintenance services to both residential and commercial properties in the Sydney metropolitan area for over 20 years and currently employ over 15 staff. Our Hunter Valley office has been operating for over 10 year and employs around 3 staff. Major Landscape Construction Projects: Wahroonga Park Playground Upgrade - Ku-ring-gai Council Kent Oval Car Park Upgrade - Ku-ring-gai Council Rumbalara Reserve Access Trails and Viewing Platform - Gosford city Council Rumbalara Reserve Casuarina Walking Trail - Gosford City Council Junior and Senior Campus Upgrades - Castle Cove Public School Central Courtyard Upgrade - Australian Catholic University Strathfield St Johns Lookout Katandra Reserve - Gosford City Council Turramurra Memorial Park - Ku-ring-gai Council Copyright 2010 Go Gardening. All Rights Reserved. Web Design by AUDIGITAL Go Gardening - Contact Us Home About Us Services Contact Us Gallery/Portfolio Go Gardening - Landscape design, construction and maintenance Contact Us Sydney Office 11 Smith Street Chatswood NSW 2067 Phone: 02 9882 3400 Sales: enquiries@gogardening.com.au Accounts: admin@gogardening.com.au Hunter Office 62 Newcastle Street Morisset NSW 2264 Phone: 029882 3400 Sales: hunter@gogardening.com.au ABN: 33 080 494 042 Contractor Licence: 91114C Copyright 2010 Go Gardening. All Rights Reserved. Web Design by AUDIGITAL Go Gardening - Services Home About Us Services Contact Us Gallery/Portfolio Go Gardening - Landscape design, construction and maintenance Services Design Construction Maintenance Wholesale Plant Nursery \u2013 located in the Morisset Copyright 2010 Go Gardening. All Rights Reserved. Web Design by AUDIGITAL"
+  }
+}

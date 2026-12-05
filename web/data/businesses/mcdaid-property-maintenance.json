@@ -1,0 +1,37 @@
+{
+  "slug": "mcdaid-property-maintenance",
+  "name": "McDaid Property Maintenance",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Brisbane",
+  "address": "37 Aurora Pl, Newport QLD 4020",
+  "phone": "1300 135 731",
+  "website": "http://www.mpmaintenance.net/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 136,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's McDaid Property Maintenance. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "MPM | Commercial Gardening",
+    "headings": [
+      "About MPM",
+      "Get a Free Quote Now!",
+      "Testimonials",
+      "Contact Us"
+    ],
+    "text": "MPM | Commercial Gardening top of page Home About Testimonials Services Contact More Use tab to navigate through the menu items. Call Us Now : 1300 135 731 Log In Your Trusted Professionals It\u2019s time to create that outdoor oasis you\u2019ve always dreamed of. The friendly and experienced professionals at MPM are here to bring your vision to life. Browse our site to see some of our latest work. About MPM Commercial Gardening Services MPM Provides a range of landscaping and gardening services throughout the Redcliffe Peninsula & North Brisbane. \u200b We are a family-owned and operated business, living locally and servicing our community. \u200b Our team at MPM will work with you to ensure your property looks the best that it can be. \u200b Our services are tailored to meet the demands of your commercial or residential property from Petrie, North Lakes, Deception Bay, Rothwell, Redcliffe, Clontarf, Brighton, Sandgate and everything in between. We provide quality work with a reliable trustworthy and dependable team. About Get a Free Quote Now! Book Now Or Call Us: 1300 135 731 Testimonials \"Customer service I knew what was happening, they rang to reschedule when the weather wasn't the best Attention to detail Price\" Leeanne T. Testimonials Gallery Our Services Fully Insured Reliable & Trustworthy Police Checked COVID Vaccinated Contact Contact Us Call or Message Us for a Free Quote! REDCLIFFE QLD 4020 info@mpmaintenance.net ABN 53 617 487 557 \u00a9 2019 by MPM Created by CJS Graphics bottom of page"
+  }
+}

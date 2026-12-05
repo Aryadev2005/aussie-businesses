@@ -1,0 +1,51 @@
+{
+  "slug": "cryo-refrigeration-services",
+  "name": "Cryo Refrigeration Services",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "34 Annie St, Hurstville NSW 2220",
+  "phone": "0410 460 467",
+  "website": "https://www.cryorefrigeration.com.au/",
+  "ownerFirstName": "Chris",
+  "rating": 5.0,
+  "reviews": 20,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Chris from Cryo Refrigeration Services. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "ducted",
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Cryo Refrigeration Services",
+    "headings": [
+      "We\u2019re here to make the world a cooler place.",
+      "Our Story.",
+      "24/7 Emergency Breakdown",
+      "Engineering and Installation",
+      "On-site Repair Service",
+      "Maintenance Service",
+      "1. Appraisal",
+      "2. Quote",
+      "3. Installation or Repair",
+      "4. Handover",
+      "FAQs.",
+      "Contact us."
+    ],
+    "text": "Cryo Refrigeration Services 0 Skip to Content Our Story Our Services Our Process FAQs Contact Us Call Now Open Menu Close Menu Our Story Our Services Our Process FAQs Contact Us Call Now Open Menu Close Menu Our Story Our Services Our Process FAQs Contact Us Call Now We\u2019re here to make the world a cooler place. Our Story. Cryo Refrigeration provides installation, maintenance and emergency breakdown repairs of commercial and industrial refrigeration systems. Our experienced team of technicians provide the highest quality of sales, service and installations for our customers all year round. We aim to provide a high quality service at competitive prices, with a team specialised in both refrigeration and air-conditioning installation and maintenance, ranging from splits systems for smaller spaces to multi head and ducted units for larger spaces. Our Cryo Refrigeration service technicians are available 24/7 for any emergency breakdowns or repairs. We're here to make the world a cooler place. Our Services. 24/7 Emergency Breakdown At Cryo Refrigeration, we know how important a rapid response is with an emergency breakdown, which is why we provide emergency breakdown assistance in Sydney within 3 hours. Engineering and Installation Whether you're looking to build a cool room, repair a cool room, or install a ducted or split-system airconditioner, the team at Cryo Refrigeration are here to provide technical assistance and make expert recommendations. We start every conversation with an in-depth discussion about your needs to allow us to bring your vision to life. On-site Repair Service Having a fully operational refrigeration system is crucial in most industries. To avoid any disruptions to your business, the team are available to provide on-site repairs and service to ensure top quality working machinery, any time of the year. Maintenance Service Poor refrigeration maintenance leads to lower productivity, resulting in lower revenue. High quality maintenance can significantly increase the life and efficiency of your commercial refrigeration system. Our experienced technicians will assess and highlight any inefficiencies and provide preventative measures to ensure that your refrigeration system is operating efficiently. Our Process. 1. Appraisal Our technicians will visit the site to assess the space and determine the type of system that is suitable for your personalised needs. 2. Quote After our personalised assessment, we will provide a quote to efficiently and effectively achieve your goals. 3. Installation or Repair The Cryo Refrigeration team will arrive on site to install a new system, or service your pre-existing system. 4. Handover Enjoy the comfort and efficiency of your new cooling system with peace of mind. FAQs. Do you work on domestic fridges as well as commercial and industrial fridges? We specialise in commercial and industrial refrigeration systems only. How do I know which cooling system is suitable for my space? Our specialist technicians will need to do a site inspection to assess and ensure your cooling system is fitted and sized up correctly, resulting in the best outcome for your needs. Do you provide gas and go services? To ensure we comply with rules and regulations, all systems that are leaking refrigerant must be repaired and serviced prior to being re-gassed, therefore we don\u2019t provide gas and go services. Do you design and install any size cool rooms and freezer rooms? Yes, our specialist technicians are equipped to design and install any size cool room tailored to your needs. Contact us. For any enquiries, please call Chris on 0410 460 467 or fill out the form below and the team will be in touch. Chris Ferles chris@cryorefrigeration.com.au 0410 460 467 Cryo Refrigeration Services ABN 23 657 418 150 ArcTick License Number: L164651 Authorisation Number: AU61937"
+  }
+}

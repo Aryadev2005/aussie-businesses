@@ -1,0 +1,39 @@
+{
+  "slug": "miles-mows-best",
+  "name": "Miles Mows Best",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "Azalea Grove, Castle Hill NSW 2154",
+  "phone": "0433 726 322",
+  "website": "https://www.milesmowsbest.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.6,
+  "reviews": 9,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Miles Mows Best. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Home | Milesmowsbest",
+    "headings": [
+      "Miles Mows Best",
+      "Call or Text",
+      "Email",
+      "Follow"
+    ],
+    "text": "Home | Milesmowsbest top of page Home Services Contact More Use tab to navigate through the menu items. Miles Mows Best So You Can Have A Rest! Miles Mows Best aims to provide top-quality lawn maintenance and other general garden services to homeowners in need. With a focus on fair pricing and exceptional customer care, this fully insured business is the perfect solution for anyone who needs help maintaining lawns. Give Peter a call or text message today at 0433726322 to learn more. \u200b \u00a92024 by milesmowsbest. Proudly created with Wix.com bottom of page Contact | Milesmowsbest top of page Home Services Contact More Use tab to navigate through the menu items. Call or Text 0433 726 322 Phone Email peterz2160@hotmail.com Mail Follow \u200b \u00a92024 by milesmowsbest. Proudly created with Wix.com bottom of page"
+  }
+}

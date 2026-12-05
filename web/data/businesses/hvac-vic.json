@@ -1,0 +1,47 @@
+{
+  "slug": "hvac-vic",
+  "name": "Hvac VIC",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "62A Yellowbox Dr, Craigieburn VIC 3064",
+  "phone": "1300 530 531",
+  "website": "https://hvac-vic.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Hvac VIC. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "reverse cycle",
+    "installation",
+    "service",
+    "commercial",
+    "heat pump"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "HVAC-VIC | Heating & Cooling Services For Victoria",
+    "headings": [
+      "Get your home upgraded by the Best",
+      "Heating & Air Conditioning Specialist",
+      "Who We Are",
+      "Our Services",
+      "Why Choose Us!",
+      "Contact Us",
+      "Check your eligibility today!",
+      "Our Offices:"
+    ],
+    "text": "HVAC-VIC | Heating & Cooling Services For Victoria Home Services Air Conditioner Installation Heat Pump Installation Solar Installation Join The Team Contact \ue08a Login / Register Select Page Get your home upgraded by the Best Heating & Air Conditioning Specialist Contact Us Who We Are We are an HVAC installation service provider based in Craigeburn, Melbourne. We provide our services all over Victoria. For 10 years, we have provided quality service to make your home more comfortable. At HVAC VIC , we\u2019re more than just efficient reverse cycle air conditioner installers; we\u2019re your trusted partners in achieving sustainable and cost-effective heating & cooling solutions for your home. HVAC VIC is your one-stop shop for all your efficient reverse cycle air conditioner needs. Learn More Our Services Air Conditioner Installation Read More Heat Pump Installation Read More Solar System Installation Read More Why Choose Us! \uf4c0 Upfront Pricing \ue0d9 Quality Services \uf509 Qualified Experts \uf4c4 Reliable HVAC VIC HVAC VIC is working on improving energy efficiency heating & cooling systems in both residential and commercial properties. We always put our best effort to serve the consumers with sincere care and efficiency. Quick Links Home Air Conditioner Installation Heat Pump Installation Solar Installation Join The Team Contact Privacy Policy Our Location Address: Suite 59, Level 3/21 Cityside Drive, Mickleham 3064 Email: contact@hvac-vic.com.au Facebook X Instagram Copyright \u00a9 2026 HVAC-VIC | Website Developed by Web Worm Contact | HVAC-VIC Home Services Air Conditioner Installation Heat Pump Installation Solar Installation Join The Team Contact \ue08a Login / Register Select Page Contact Us Check your eligibility today! \" * \" indicates required fields Our Offices: Address: Suite 59, Level 3/21 Cityside Drive, Mickleham 3064 Email: contact@hvac-vic.com.au HVAC VIC HVAC VIC is working on improving energy efficiency heating & cooling systems in both residential and commercial properties. We always put our best effort to serve the consumers with sincere care and efficiency. Quick Links Home Air Conditioner Installation Heat Pump Installation Solar Installation Join The Team Contact Privacy Policy Our Location Address: Suite 59, Level 3/21 Cityside Drive, Mickleham 3064 Email: contact@hvac-vic.com.au Facebook X Instagram Copyright \u00a9 2026 HVAC-VIC | Website Developed by Web Worm"
+  }
+}

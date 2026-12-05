@@ -1,0 +1,41 @@
+{
+  "slug": "qc-connect",
+  "name": "QC Connect",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "28 Beamish Rd, Northmead NSW 2152",
+  "phone": "0480 476 273",
+  "website": "https://qcconnect.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 32,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's QC Connect. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "All Electrical & Air Conditioning Services | QC Connect",
+    "headings": [
+      "Complete Electrical & Air Conditioning Solutions",
+      "Complete Electrical & Air Conditioning Solutions",
+      "What's on Offer",
+      "Contact Us"
+    ],
+    "text": "All Electrical & Air Conditioning Services | QC Connect Home Electrical Electrical Air Conditioning Air Conditioning Solar & Battery Solar & Battery More Home Electrical Electrical Air Conditioning Air Conditioning Solar & Battery Solar & Battery Home Electrical Electrical Air Conditioning Air Conditioning Solar & Battery Solar & Battery Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions We also provide EV Chargers and Solar & Battery Systems Get a Free Quote info@qcconnect.com.au Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions Complete Electrical & Air Conditioning Solutions We also provide EV Chargers and Solar & Battery Systems Get a Free Quote info@qcconnect.com.au What's on Offer Looking for an Electrician Near Me? We specialize in providing top-tier electrical & air conditioning services, from installation to repairs and maintenance. We will aim to meet your budget requirements whilst maintaining a standard quality of work. Any works will be carried out to the relevant codes and standards. Based in Northmead, we service North Rocks, Parramatta, Ryde, Blacktown, and Hills District. Fully licensed and insured with over 5 years of experience. Free Solar Check with any paid Air-Conditioning Maintenance Booking Find out more Contact Us To get a free quote, or if you have any questions, feel free to call or email us anytime. Message us on WhatsApp QC Connect Pty Ltd 28 Beamish Rd, Northmead NSW 2152 0480 476 273 info@qcconnect.com.au Hours Open today 12:00 am \u2013 12:00 am 24/7 Emergency Electrical Services Fixed Quotes - Same Day Over the Phone Quotes for Most Jobs Get a Free & Fast Quote! Get a Free & Fast Quote! Get directions find us on google ARCtick Licence AU066157 Company Licence 482977C ABN 35 686 228 348 QC Connect | Electrical & Air-Conditioning 28 Beamish Rd, Northmead NSW 2152 0480 476 273 info@qcconnect.com.au \u00a9 QC Connect Pty Ltd"
+  }
+}

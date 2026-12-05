@@ -1,0 +1,45 @@
+{
+  "slug": "eschol-park-lawn-and-gardening-services",
+  "name": "Eschol Park Lawn and Gardening Services",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "18 Marsanne Pl, Eschol Park NSW 2558",
+  "phone": "0416 060 828",
+  "website": "http://www.escholparklawnandgardeningservices.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 58,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Eschol Park Lawn and Gardening Services. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "tree"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Eschol Park lawn and gardening services",
+    "headings": [
+      "YOUR LOCAL LAWN AND GARDENING SPECIALIST",
+      "0416 060 828",
+      "Contact us.",
+      "0416 060 828",
+      "GRANNY FLAT LAWN",
+      "MEDIUM LAWN",
+      "LARGE LAWN",
+      "CORNER BLOCK LAWN",
+      "GARDENING"
+    ],
+    "text": "Eschol Park lawn and gardening services 0 Skip to Content Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US YOUR LOCAL LAWN AND GARDENING SPECIALIST 0416 060 828 Made with Squarespace Contact 3 \u2014 Eschol Park lawn and gardening services 0 Skip to Content Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US Contact us. Escholparklawnandgardening@gmail.com 0416 060 828 Made with Squarespace Services 1 \u2014 Eschol Park lawn and gardening services 0 Skip to Content Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US Open Menu Close Menu Home OUR SERVICES AND PRICING Contact US Our services. GRANNY FLAT LAWN $40.00-$50.00 MEDIUM LAWN $50.00 - $60.00 LARGE LAWN $60.00-$70.00 CORNER BLOCK LAWN $80.00-$100.00 GARDENING $100 P/H GARDENING INCLUDES WEEDING,PRUNING,HEDGING,TREE REMOVAL,EDGING, CUTTING, YARD CLEARING Made with Squarespace"
+  }
+}

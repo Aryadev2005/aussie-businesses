@@ -1,0 +1,49 @@
+{
+  "slug": "chillmech-services",
+  "name": "Chillmech Services",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "50 Industrial Park Dr, Lilydale VIC 3140",
+  "phone": "(03) 9735 3066",
+  "website": "http://www.chillmech.com.au/",
+  "ownerFirstName": "",
+  "rating": 3.4,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Chillmech Services. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Chiller | Chillmech Services | Melbourne | Australia",
+    "headings": [
+      "Commercial HVAC & Mechanical Services",
+      "24/7 Service",
+      "365 Days a year",
+      "Specialists in chillers, mechanical, air conditioning and essential services for commercial buildings.",
+      "Chillers Commissioning & Decommissioning Service & Repairs Retrofits & Upgrades",
+      "Air Conditioning & Mechanical Services Installation & Replacement Maintenance & Servicing Breakdown Support",
+      "Essential Services Fire Shutdown Testing Fire Damper Inspection & Testing Stair Pressurisation Testing",
+      "Industries Healthcare Government Commercial Property Data Centres Education Industrial",
+      "Our Story Discover how Chillmech grew into a trusted commercial HVAC specialist.",
+      "Our Clients Discover the organisations that trust Chillmech with their HVAC needs.",
+      "Accreditations Discover the standards that support our commitment to quality, safety and environmental responsibility."
+    ],
+    "text": "Chiller | Chillmech Services | Melbourne | Australia top of page 03 9735 3066 24/7 Service Customer Login Services Chillers A/C & Mechanical Essential Services Industries Equipment We Service About Us Our Story Why Choose Chillmech Our Clients Accreditations Contact More Use tab to navigate through the menu items. Commercial HVAC & Mechanical Services 24/7 Service 365 Days a year Specialists in chillers, mechanical, air conditioning and essential services for commercial buildings. Chillers Commissioning & Decommissioning Service & Repairs Retrofits & Upgrades Air Conditioning & Mechanical Services Installation & Replacement Maintenance & Servicing Breakdown Support Essential Services Fire Shutdown Testing Fire Damper Inspection & Testing Stair Pressurisation Testing Industries Healthcare Government Commercial Property Data Centres Education Industrial Our Story Discover how Chillmech grew into a trusted commercial HVAC specialist. Our Clients Discover the organisations that trust Chillmech with their HVAC needs. Accreditations Discover the standards that support our commitment to quality, safety and environmental responsibility. Information About Us Services Contact Us Services Chillers Mechanical Maintenance Essential Services About Us Our Story Our Clients Accreditations Industries We Support Contact Us Head Office Factory 50 Industrial Park Drive, Lilydale VIC 3140 \u200b General Enquiries 03 9735 3066\u200b service@chillmech.com.au Authorisation No. AU10640 \u200b\u200b \u00a9 2026 Chillmech Services Pty Ltd. All rights reserved. \u200b \u200b bottom of page"
+  }
+}

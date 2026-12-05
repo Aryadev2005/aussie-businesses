@@ -1,0 +1,45 @@
+{
+  "slug": "volkan-garden-services",
+  "name": "Volkan Garden Services",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "Noble St, Allawah NSW 2218",
+  "phone": "0412 562 730",
+  "website": "https://www.volkangardenservices.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 64,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Volkan Garden Services. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "hedge",
+    "tree",
+    "planting"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Home | Volkan Garden Servic",
+    "headings": [
+      "VOLKAN Garden Services",
+      "Our Work",
+      "Services",
+      "Our Story",
+      "What Our Clients Say",
+      "Get in Touch",
+      "Volkan Garden Services"
+    ],
+    "text": "Home | Volkan Garden Servic top of page VOLKAN Garden Services Home Welcome About Services Contact Gallery Volkan Garden Services has been providing exceptional gardening services to Sydney. Our team of experts is committed to delivering superior quality services at fair prices, and we guarantee exceptional customer service when you work with us. Let us transform your outdoor space into a beautiful oasis that you can enjoy all year round. See our work Our Work At Volkan Garden Services we put our heart and soul into our work to make sure our clients are happy each time. Services Our garden services offer a comprehensive range of solutions to keep your outdoor space looking its best. From regular lawn maintenance and landscaping design to seasonal clean-ups and planting, our team is dedicated to enhancing the beauty and health of your garden. Let us you create a stunning garden that you can enjoy for years to come! Lawn Mowing Tree & Hedge trimming Planting High Pressure Cleaning Our Story Trusted Gardening Services At Volkan Garden Services, we are dedicated to providing high-quality gardening services that exceed our clients' expectations. Since starting our business, we have been committed to working efficiently and communicating effectively with our clients to ensure that each project is completed to perfection. Our team caters to each project's specific needs to ensure excellence and customer satisfaction. Contact us today for more information or to schedule a service. What Our Clients Say At Volkan Garden Services, we are committed to delivering exceptional services and experiences to our clients. Take a look below at what our former and returning clients have to say about our services. Alexander V. Bardwell Park, NSW \"Volkan Garden Services transformed my garden into a beautiful and functional space that I can enjoy all year round. George was professional, efficient, and delivered high-quality work.\" Claire W. Epping, NSW \"I highly recommend Volkan Garden Services for all your gardening needs. George is knowledgeable, reliable, and always goes above and beyond to exceed expectations.\" Steven A. Blakehurst, NSW \"I have been using Volkan Garden Services for several months now and have always been impressed with their services. George is friendly, professional, and always delivers exceptional results.\" Get in Touch 0412 562 730 volkangardenservices@gmail.com Volkan Garden Services \u200b bottom of page"
+  }
+}

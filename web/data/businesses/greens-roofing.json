@@ -1,0 +1,41 @@
+{
+  "slug": "greens-roofing",
+  "name": "Greens Roofing",
+  "niche": "roofer",
+  "nicheLabel": "roofing",
+  "city": "Melbourne",
+  "address": "10/11 Havelock Rd, Bayswater VIC 3153",
+  "phone": "(03) 9729 7799",
+  "website": "http://www.greensroofing.com.au/",
+  "ownerFirstName": "Tony",
+  "rating": 4.6,
+  "reviews": 7,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Roof & Gutter Check",
+    "deal": "a full roof inspection plus gutter clean for $199 (normally $320)",
+    "hook": "catch cracked tiles and blocked gutters before the winter rain"
+  },
+  "sms": "Hi {first_name}, it's Tony from Greens Roofing. Catch cracked tiles and blocked gutters before the winter rain. For past customers we're doing a full roof inspection plus gutter clean for $199 (normally $320). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 600,
+  "services": [
+    "roof restoration",
+    "re-roof",
+    "tile"
+  ],
+  "suggestedQuestions": [
+    "Can you check a leak this week?",
+    "Do you do Colorbond roofs?",
+    "How much is a roof restoration?"
+  ],
+  "knowledge": {
+    "title": "Greens Roofing \u2013 Supplier and Repairer of Terracotta & Concrete Roof Tiles",
+    "headings": [
+      "About Us",
+      "Contact Us",
+      "Showroom & Factory Address",
+      "Extensions"
+    ],
+    "text": "Greens Roofing \u2013 Supplier and Repairer of Terracotta & Concrete Roof Tiles Home About Us Services Roof Restoration Extensions New Roofs Products Gallery Contact Us Supplier & installer of terrracotta & concrete roofing tiles Our business is to supply and fit Terracotta and Concretre Roofing Tiles. We specialise in New Roofs, Extensions and Re-Roofs. Greens Roofing is a family business with over 35 years experience. We pride ourselves on quality workmanship. All our work is carried out by qualified and experienced roof tilers. Call us today for a free no obligation quote. \u00a9 Copyright 2022 Greens Roofing | Site Map | Website Designed and Hosted by Burst Creative keyboard_arrow_up Menu About Us \u2013 Greens Roofing Home About Us Services Roof Restoration Extensions New Roofs Products Gallery Contact Us Supplier & installer of terrracotta & concrete roofing tiles About Us Greens Roofing is a family owned and operated Melbourne based business with 50 years of knowledge and experience on all roofing solutions. Greens Roofing operates with honesty, integrity and good old fashioned service and has a very distinguished reputation. We stand by and guarantee all workmanship and materials. Our highly skilled and licensed tradesmen are fully insured with public liability and follow all health and safety regulations. \u00a9 Copyright 2022 Greens Roofing | Site Map | Website Designed and Hosted by Burst Creative keyboard_arrow_up Menu Contact Us \u2013 Greens Roofing Home About Us Services Roof Restoration Extensions New Roofs Products Gallery Contact Us Supplier & installer of terrracotta & concrete roofing tiles Contact Us Showroom & Factory Address Factory 10, 11 Havelock Road, Bayswater VIC 3153 Phone: 03 9729 7799 Fax: 03 9729 7796 Contact Tony: 0418 10 60 20 tony@greensroofing.com.au Contact Sheldon: 0419 51 56 50 sheldon@greensroofing.com.au \u00a9 Copyright 2022 Greens Roofing | Site Map | Website Designed and Hosted by Burst Creative keyboard_arrow_up Menu Services \u2013 Greens Roofing Home About Us Services Roof Restoration Extensions New Roofs Products Gallery Contact Us Supplier & installer of terrracotta & concrete roofing tiles \u00a9 Copyright 2022 Greens Roofing | Site Map | Website Designed and Hosted by Burst Creative keyboard_arrow_up Menu Extensions \u2013 Greens Roofing Home About Us Services Roof Restoration Extensions New Roofs Products Gallery Contact Us Supplier & installer of terrracotta & concrete roofing tiles Extensions Are you envisioning a beautiful and seamless integration of your house extension with your existing property? Look no further! At Greens Roofing, we specialise in crafting impeccable tile roofing solutions that perfectly match the aesthetics and functionality of your home extensions. \u00a9 Copyright 2022 Greens Roofing | Site Map | Website Designed and Hosted by Burst Creative keyboard_arrow_up Menu"
+  }
+}

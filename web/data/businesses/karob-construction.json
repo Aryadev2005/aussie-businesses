@@ -1,0 +1,45 @@
+{
+  "slug": "karob-construction",
+  "name": "Karob Construction",
+  "niche": "roofer",
+  "nicheLabel": "roofing",
+  "city": "Sydney",
+  "address": "21b Beazley St, Ryde NSW 2112",
+  "phone": "0450 015 052",
+  "website": "http://www.karobcarpentry.com.au/",
+  "ownerFirstName": "Robert",
+  "rating": 5.0,
+  "reviews": 11,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Roof & Gutter Check",
+    "deal": "a full roof inspection plus gutter clean for $199 (normally $320)",
+    "hook": "catch cracked tiles and blocked gutters before the winter rain"
+  },
+  "sms": "Hi {first_name}, it's Robert from Karob Construction. Catch cracked tiles and blocked gutters before the winter rain. For past customers we're doing a full roof inspection plus gutter clean for $199 (normally $320). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 600,
+  "services": [],
+  "suggestedQuestions": [
+    "Can you check a leak this week?",
+    "Do you do Colorbond roofs?",
+    "How much is a roof restoration?"
+  ],
+  "knowledge": {
+    "title": "karob",
+    "headings": [
+      "",
+      "Based in Sydney Karob Construction Group has over 20 years experience in the construction industry, both in Australia and abroad.",
+      "",
+      "quality Building & Carpentry services",
+      "Contact us",
+      "PHONE ROBERT ON 0450015052",
+      "OR Please complete the form below",
+      "Our skillset stretches across all aspects of building and construction.",
+      "Residential",
+      "Commercial",
+      "Heritage",
+      "Labour Hire"
+    ],
+    "text": "karob About Home Contact Services Welcome About Home Contact Services Welcome Based in Sydney Karob Construction Group has over 20 years experience in the construction industry, both in Australia and abroad. We pride ourselves on exceeding customer expectations and delivering all work on budget, within the agreed time frame, and to the highest Industry Standards. We are happy to work on projects of all sizes, be it small or large scale, residential or commercial. Our fully qualified professional tradesmen are committed to deliver quality services on time, every time. quality Building & Carpentry services Contact us If you have a project, we'd love to help you complete it! PHONE ROBERT ON 0450015052 robert@karobcarpentry.com.au OR Please complete the form below View fullsize Our skillset stretches across all aspects of building and construction. Residential Highly skilled in Building & Carpentry, we are able to apply our skills to a wide range of situations. In terms of residential applications, we are able to assist with both minor and major home renovations. From timber frames, roofing, flooring, doors, skirting and architraves, through to timber cladding, window installation, fencing, decking and even attic conversions, our experienced carpenters can assist. Coogee Coogee Commercial When it comes to commercial applications, we have worked on a broad range of projects from office blocks and retail stores, through to childcare centres and government buildings. We have worked on projects such as the International Towers at Barangaroo and the display suite for Crown Casino. Barangaroo - Tower One The Prince Hotel Kirrawee Barangaroo - Tower One The Prince Hotel Kirrawee Barangaroo - Tower One Heritage We also have a passion for heritage buildings and have developed our skill set accordingly. From elaborate late Victorian era terraces, through to the ornate detail in federation style homes, we understand that heritage restorations require an eye for detail. We have contributed to the restoration of a number of heritage buildings to date. McMahons Point Nsw Labour Hire Karob Construction Group also offer an experienced team of labour hire personnel. Our carpenters have been trained in accordance with our exacting standards and possess an exceptional level of skill and expertise, and are reliable and trustworthy. Back To Top Powered by Squarespace"
+  }
+}

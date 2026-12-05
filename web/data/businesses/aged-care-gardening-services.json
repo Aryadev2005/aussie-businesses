@@ -1,0 +1,46 @@
+{
+  "slug": "aged-care-gardening-services",
+  "name": "Aged Care Gardening Services",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Melbourne",
+  "address": "1 Lady Nelson Pkwy, Bittern VIC 3918",
+  "phone": "0419 003 735",
+  "website": "https://www.agedcaregardeningservices.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 61,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Aged Care Gardening Services. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "mulch",
+    "garden maintenance"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Aged Care Garden Services - Professional Garden Maintenance in Mornington Peninsula",
+    "headings": [
+      "Professional Garden Services for Aged Care & Residential",
+      "Our Services",
+      "Lawn Mowing",
+      "Garden Maintenance",
+      "Landscape Maintenance",
+      "About Aged Care Garden Services",
+      "What Our Clients Say",
+      "Get a Free Quote",
+      "Contact Information"
+    ],
+    "text": "Aged Care Garden Services - Professional Garden Maintenance in Mornington Peninsula 0419 003 735 Home Services About Get a Quote Professional Garden Services for Aged Care & Residential Quality lawn mowing, gardening, and landscape maintenance in Mornington Peninsula and South East Melbourne Get a Free Quote Our Services Lawn Mowing Professional lawn mowing services to keep your property looking pristine. We provide regular scheduled maintenance to ensure your lawns are always well-maintained. Garden Maintenance Complete garden care including weeding, pruning, mulching, and general upkeep. We ensure your gardens remain healthy and attractive year-round. Landscape Maintenance Comprehensive landscape maintenance for residential and aged care properties. We maintain the overall appearance and health of your outdoor spaces. About Aged Care Garden Services Hi, I'm Andrew Evans, and I've been providing professional garden maintenance services to aged care facilities and residential properties across the Mornington Peninsula and South East Melbourne for many years. I understand the unique needs of aged care facilities and take pride in creating safe, beautiful outdoor spaces that residents can enjoy. My services are reliable, professional, and tailored to meet your specific requirements. Whether you need regular lawn mowing, comprehensive garden maintenance, or ongoing landscape care, I'm here to help keep your property looking its best. What Our Clients Say \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \"Excellent service! Andrew is reliable, professional, and always does a great job. Our gardens have never looked better.\" - Local Resident \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \"We've been using Aged Care Garden Services for our facility for years. Andrew understands our needs and the residents love the beautiful gardens.\" - Aged Care Facility Manager \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \u00e2\u0098 \"Very professional and reasonably priced. Highly recommend for anyone in the Mornington Peninsula area looking for quality garden maintenance.\" - Happy Customer Get a Free Quote Contact Information Phone: 0419 003 735 Email: info@agedcaregardeningservices.com.au Service Area: Mornington Peninsula and South East Melbourne \u00a9 2024 Aged Care Garden Services. All rights reserved. Professional garden maintenance in Mornington Peninsula and South East Melbourne"
+  }
+}

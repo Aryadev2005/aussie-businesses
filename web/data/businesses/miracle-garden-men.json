@@ -1,0 +1,41 @@
+{
+  "slug": "miracle-garden-men",
+  "name": "Miracle Garden Men",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Melbourne",
+  "address": "20 Bruce St, Mornington VIC 3931",
+  "phone": "0418 535 582",
+  "website": "https://www.miraclegm.com.au/contact-8",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Miracle Garden Men. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "tree"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Contact | Miracle Garden Men",
+    "headings": [
+      "Contact",
+      "Let's Chat",
+      "Miracle Garden Men",
+      "Contact",
+      "Let's Chat",
+      "Miracle Garden Men"
+    ],
+    "text": "Contact | Miracle Garden Men top of page Home Contact Blog More Use tab to navigate through the menu items. Contact Feel free to submit an enquiry via our online form and we will be in touch with you to discuss your gardening needs. Let's Chat Phone 0418 535 582 Email info@miraclegm.com.au Social Media Heading 6 Miracle Garden Men Bret 0418 535 582 info@miraclegm.com.au Factory 1, 20 Bruce Street, Mornington VIC 3931 Opening Hours Mon - Fri 7am - 4pm Sat - By Appointment bottom of page Contact | Miracle Garden Men top of page Home Contact Blog More Use tab to navigate through the menu items. Contact Feel free to submit an enquiry via our online form and we will be in touch with you to discuss your gardening needs. Let's Chat Phone 0418 535 582 Email info@miraclegm.com.au Social Media Heading 6 Miracle Garden Men Bret 0418 535 582 info@miraclegm.com.au Factory 1, 20 Bruce Street, Mornington VIC 3931 Opening Hours Mon - Fri 7am - 4pm Sat - By Appointment bottom of page"
+  }
+}

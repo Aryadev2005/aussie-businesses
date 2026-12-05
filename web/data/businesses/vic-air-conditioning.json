@@ -1,0 +1,44 @@
+{
+  "slug": "vic-air-conditioning",
+  "name": "Vic Air Conditioning",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Elm St, Hawthorn VIC 3122",
+  "phone": "(03) 9191 6339",
+  "website": "https://www.vic-air.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 28,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Vic Air Conditioning. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Vic Air - Air Conditioning Install, Air Con Service, Hvac Installation",
+    "headings": [
+      "INSTALLATION, SERVICE, REPAIRS & COMMISSIONING",
+      "LOCAL AND DEPENDABLE",
+      "VIC AIR WAS HIGHLY RECOMMENDED",
+      "EXCELLENT AND LOCAL",
+      "NO ONE HAS EVER GONE INTO THIS MUCH DETAIL BEFORE",
+      "THAT WAS THE QUICKEST TURN AROUND ON A JOB IN HISTORY"
+    ],
+    "text": "Vic Air - Air Conditioning Install, Air Con Service, Hvac Installation FAST HVAC RESPONSE 9191 6339 Home Services Contact Us More Home Services Contact Us FAST HVAC RESPONSE 9191 6339 Home Services Contact Us INSTALLATION, SERVICE, REPAIRS & COMMISSIONING LOCAL AND DEPENDABLE LOCAL AND DEPENDABLE LOCAL AND DEPENDABLE LOCAL AND DEPENDABLE We pride ourselves on our dependability. With over 20 years of expertise in the commercial, industrial and domestic industry VIC AIR WAS HIGHLY RECOMMENDED TINA - FACEBOOK 24/7 HVAC SERVICE We will find HVAC solutions that fit your heating and cooling needs. We provide a full consultation to explain all of your available air conditioning install and service options. RELIABLE HVAC PROFESSIONALS Whether you need a HVAC maintenance check or an emergency repair, we are here to service all of your needs. SATISFACTION GUARANTEED We serve commercial and residential clients, offering a variety of money-saving HVAC solutions. EXCELLENT AND LOCAL DEBBIE - FACEBOOK NO ONE HAS EVER GONE INTO THIS MUCH DETAIL BEFORE E. AYTON - SOUTH YARRA THAT WAS THE QUICKEST TURN AROUND ON A JOB IN HISTORY DALE - HUBAIR Contact Located in Hawthorn Servicing Melbourne and surrounding areas. 9191 6339 info@vic-air.com Copyright \u00a9 2026 Vic Air - All Rights Reserved. This website uses cookies. We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data. Accept"
+  }
+}

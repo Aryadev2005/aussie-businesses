@@ -1,0 +1,45 @@
+{
+  "slug": "watmek-services",
+  "name": "Watmek Services",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Brisbane",
+  "address": "39 Enterprise St, Cleveland QLD 4163",
+  "phone": "0434 394 226",
+  "website": "http://watmek.com.au/",
+  "ownerFirstName": "Dale",
+  "rating": 5.0,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Dale from Watmek Services. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "HOME | watmek",
+    "headings": [
+      "Watmek Services is a mechanical services company",
+      "specialising in air conditioning and refrigeration solutions ,",
+      "based in South-East Queensland.",
+      "ABOUT WATMEK SERVICES",
+      "CONTACT US",
+      "Call us today",
+      "0434 394 226",
+      "Submit Enquiry"
+    ],
+    "text": "HOME | watmek top of page HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. Watmek Services is a mechanical services company specialising in air conditioning and refrigeration solutions , based in South-East Queensland. HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. Unit 3, 42 Trade Street, Lytton QLD 4178 | P.O. Box 697, Bulimba QLD 4171 M 0434 394 226 E admin@watmek.com.au W www.watmek.com.au \u00a9 2023 WATMEK SERVICES PTY LTD. RTA No: AU27784 bottom of page ABOUT US | watmek top of page HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. ABOUT WATMEK SERVICES \u200b Watmek Services perform design, installation, preventative maintenance, service contracts and mechanical services projects for commercial, industrial and high-end residential systems and buildings. Owner and Director, Dale Watts has over 20 years experience in the Heating, Ventilation and Air Conditioning (HVAC) industry and during this time has worked at some of Queensland\u2019s largest air conditioning and service companies. Dale brings a vast amount of knowledge to the business, with his HVAC experience including: shopping centres and large supermarkets, high rise buildings, hospitals, government facilities, business centres, industrial buildings and processing plants. When establishing Watmek Services, the aim was simple - to deliver high quality, reliable, mechanical service solutions with personal service. Watmek Services prides itself on achieving above and beyond client expectations. HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. Unit 3, 42 Trade Street, Lytton QLD 4178 | P.O. Box 697, Bulimba QLD 4171 M 0434 394 226 E admin@watmek.com.au W www.watmek.com.au \u00a9 2023 WATMEK SERVICES PTY LTD. RTA No: AU27784 bottom of page CONTACT US | watmek top of page HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. CONTACT US Unit 3, 42 Trade Street, Lytton QLD 4178 P.O. Box 697, Bulimba QLD 4171 M 0434 394 226 E admin@watmek.com.au W www.watmek.com.au Call us today 0434 394 226 Submit Enquiry HOME ABOUT US OUR SERVICE OUR CAPABILITIES GALLERY CONTACT US More Use tab to navigate through the menu items. Unit 3, 42 Trade Street, Lytton QLD 4178 | P.O. Box 697, Bulimba QLD 4171 M 0434 394 226 E admin@watmek.com.au W www.watmek.com.au \u00a9 2023 WATMEK SERVICES PTY LTD. RTA No: AU27784 bottom of page"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "gardener-son",
+  "name": "Gardener & Son",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Melbourne",
+  "address": "2 Churchill St, Mont Albert VIC 3127",
+  "phone": "0406 059 866",
+  "website": "http://gardenerandson.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 58,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Gardener & Son. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "garden design",
+    "tree",
+    "planting"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Indigenous & Native Garden Design Melbourne | Gardener & Son",
+    "headings": [
+      "Gardens that belong here.",
+      "Before the garden, the place.",
+      "A native garden next door.",
+      "A garden isn't finished when we leave.",
+      "Care while it establishes.",
+      "Measure what it gives back.",
+      "The two of us.",
+      "Your garden begins here."
+    ],
+    "text": "Indigenous & Native Garden Design Melbourne | Gardener & Son GARDENER & SON SHOP GARDENS TEND STUDIO BEGIN \u2192 WURUNDJERI WOI WURRUNG COUNTRY / MELBOURNE Gardens that belong here. We design and build indigenous gardens for city homes \u2014 beginning with what grew on each address before the city did. BEGIN YOUR GARDEN \u2192 SEE THE GARDENS \u2193 SITE READING PLACE LOCAL SOIL LIVING WATER HELD HABITAT FORMING SEASON \u2014 A GARDEN IS A LIVING SYSTEM, NOT A FINISHED OBJECT. START WITH THE ADDRESS Before the garden, the place. We don't start with a look. We start with the ecology of your street \u2014 what grew here, where the water moves, what habitat remains nearby \u2014 then design and install a native garden that lets this small piece of Melbourne take part again. Place COUNTRY / BIOREGION / EVC Soil STRUCTURE / LIFE / INPUTS Water FLOW / HOLD / INFILTRATE Plants GROUND \u2192 SHRUB \u2192 CANOPY Habitat LOGS / ROCK / LITTER / WATER Time ESTABLISH / CHANGE / REMEMBER DISCOVER WHAT GREW AT YOUR ADDRESS \u2192 OUR WORK STREET ELEVATION / HAWTHORN EAST \u2190 \u2192 HAWTHORN EAST A native garden next door. DESIGN FRONT GARDEN EVC 68 / CREEKLINE GRASSY WOODLAND SPECIES 20 CANOPY RED-FLOWERING YELLOW GUM PATH RECLAIMED BRICK FLOWERING EVERY MONTH STATUS IN DESIGN VIEW THE FULL DESIGN SHEET \u2197 AFTER THE BUILD A garden isn't finished when we leave. New plantings take a few seasons to settle. We can stay on through that time \u2014 watching how the garden responds and stepping in when it needs us. TEND Care while it establishes. Ongoing ecological garden care, observation and seasonal intervention from the people who built it. EXPLORE TEND \u2192 REGISTRY Measure what it gives back. A living ecological record of the garden, following its contribution to biodiversity and habitat over time. VIEW THE REGISTRY \u2192 CRAFT, NOT SCALE The two of us. Gardener & Son is a small practice by design. We read the place, build the garden with our own hands, and keep coming back to see what it does. READ THE FIELD GUIDE \u2192 NATASHA \u2014 CO-FOUNDER / GARDEN DESIGNER TYSON \u2014 CO-FOUNDER / GARDEN DESIGNER WHERE GARDENS BEGIN Your garden begins here. Tell us about your place. We'll start with what's already there, what once belonged there, and what the garden could become. BEGIN YOUR GARDEN \u2192 GARDENER & SON Indigenous and native garden design + installation for Melbourne homes. CONTACT hello@gardenerandson.com 0406 059 866 STUDIOS 140 Auburn Road, Hawthorn VIC 3122 2 Churchill Street, Mont Albert VIC 3127 OUR WIDER PRACTICE Plants of Place \u2014 nursery Heirloom \u2014 objects Field Guide \u2014 practice Find My EVC Find My Ecological Garden Find My Native Plants Ecological Registry ACKNOWLEDGEMENT OF COUNTRY At Gardener & Son, we acknowledge the Wurundjeri Woi Wurrung people of the Kulin Nation, the Traditional Custodians of the land on which we live and work. We honour their enduring connection to Country \u2014 and the grasslands, woodlands, and wetlands that once flourished here through generations of care and balance. These living systems were not lost to time, but to disconnection. Our work seeks to rekindle that relationship, restoring native ecologies and weaving biodiversity back into the urban fabric \u2014 each garden a quiet act of remembrance and renewal. GARDENER & SON \u00a9 2026 Brand book HAWTHORN \u2722 MONT ALBERT \u2722 MELBOURNE"
+  }
+}

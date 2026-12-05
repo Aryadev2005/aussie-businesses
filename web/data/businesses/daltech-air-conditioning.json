@@ -1,0 +1,43 @@
+{
+  "slug": "daltech-air-conditioning",
+  "name": "DalTech Air Conditioning",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "100 Pacific Parade, Dee Why NSW 2099",
+  "phone": "0431 532 151",
+  "website": "https://daltechairconditioning.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 28,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's DalTech Air Conditioning. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "DalTech Air Conditioning | Installation, Repair & Maintenance \u2014 Dee Why NSW",
+    "headings": [
+      "Air Conditioning Services by DalTech \u2014 Dee Why NSW",
+      "EXPERT AIR CONDITIONING SERVICES",
+      "SEE WHAT OUR CUSTOMERS ARE SAYING!",
+      "CONTACT US",
+      "Get a Quote Today!",
+      "FREQUENTLY ASKED QUESTIONS"
+    ],
+    "text": "DalTech Air Conditioning | Installation, Repair & Maintenance \u2014 Dee Why NSW HOME SERVICES CONTACT US Air Conditioning Services by DalTech \u2014 Dee Why NSW AIR CONDITIONING SERVICES BY DALTECH We offer complete heating and cooling solutions, including expert air conditioning installation and reliable air con repair, tailored to meet every requirement. Our services also include preventative maintenance to keep your systems running efficiently. CALL US AIR CONDITIONING SERVICES BY DALTECH We offer complete heating and cooling solutions, including expert air conditioning installation and reliable air con repair, tailored to meet every requirement. Our services also include preventative maintenance to keep your systems running efficiently. CALL US AIR CONDITIONING SERVICES BY DALTECH We offer complete heating and cooling solutions, including expert air conditioning installation and reliable air con repair, tailored to meet every requirement. Our services also include preventative maintenance to keep your systems running efficiently. CALL US EXPERT AIR CONDITIONING SERVICES LEARN MORE SEE WHAT OUR CUSTOMERS ARE SAYING! 5.0 \u2014 DalTech Air Conditioning \u2014 23 Reviews \" Highly recommend DalTech Air Conditioning. \" Andrew Matters 20/07/2026 \" Cameron and his 2 colleagues installed a Mitsi... \" Damon Hartley 16/07/2026 \" Cameron and his work-mate came at very short notice... \" Juel Briggs 20/06/2026 CONTACT US Better yet, see us in person! We maintain constant communication with our customers throughout the process, whether it's for expert air conditioning installation, air con repair, or other heating and cooling solutions. If you have questions, need a quote, or have special requests regarding preventative maintenance, just drop us a line. 1/100 Pacific Parade, Dee Why, NSW 2099, Australia GENERAL ENQUIRIES Phone: +61 431 532 151 Email: Info@daltechairconditioning.com.au GET A QUOTE TODAY! GET DIRECTIONS Get a Quote Today! FREQUENTLY ASKED QUESTIONS What kind of services does DalTech Air Conditioning offer? How often should I have my system serviced? Does DalTech Air Conditioning offer emergency services? CONTACT +61 431 532 151 - Pacific Parade, Dee Why, NSW, 2099 info@daltechairconditioning.com.au Copyright \u00a9 2026 DalTech Air Conditioning - All Rights Reserved."
+  }
+}

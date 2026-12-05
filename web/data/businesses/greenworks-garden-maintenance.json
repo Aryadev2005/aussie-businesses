@@ -1,0 +1,43 @@
+{
+  "slug": "greenworks-garden-maintenance",
+  "name": "Greenworks Garden Maintenance",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Melbourne",
+  "address": "25 Tower Dr, Briar Hill VIC 3088",
+  "phone": "0418 585 279",
+  "website": "https://greenworksgardenmaintenance.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 8,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Greenworks Garden Maintenance. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "hedge",
+    "mulch",
+    "irrigation",
+    "garden maintenance"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Greenworks Garden Maintenance",
+    "headings": [
+      "Affordable Garden Maintenance.  Get your weekends back.",
+      "Get in Touch",
+      "0418 585 279",
+      "What we do"
+    ],
+    "text": "Greenworks Garden Maintenance 0 Skip to Content Get in Touch Our Story Gallery Blog Request a Quote Open Menu Close Menu Open Menu Close Menu Get in Touch Our Story Gallery Blog Request a Quote Get in Touch Our Story Gallery Blog Request a Quote Affordable Garden Maintenance. Get your weekends back. Get in Touch Get in Touch 0418 585 279 Welcome to Greenworks Garden Maintenance in Melbourne\u2019s North Eastern Suburbs. Apart from lawn mowing and general garden cleanup, our services also include pruning, hedging, mulching and garden irrigation. We can be contacted [8am-7pm Monday to Saturday]. Get in touch by calling the number above or online . What we do Greenworks Garden Maintenance can keep your garden maintained all year round, leaving your weekends free to enjoy Hedge Trimming Pruning Garden Cleanup Lawn Mowing Mulching Garden Irrigation At Greenworks Garden Maintenance, We work with small to Medium gardens in the north east of Melbourne. we service areas such as Greensborough, Briar Hill, Watsonia, McLeod, Rosanna, St Helena, Bundoora, Eltham, Lower Plenty, Viewbank, Plenty and Diamond Creek . we can also accomodate areas not mentioned. Our Story Get in Touch Gallery Request a Quote Call us Today 0418 585 279 Made with Squarespace"
+  }
+}

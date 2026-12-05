@@ -1,0 +1,41 @@
+{
+  "slug": "vellairpro-air-conditioning-refrigeration",
+  "name": "VELLAIRPRO Air Conditioning & Refrigeration",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "48 George St, Parramatta NSW 2150",
+  "phone": "(02) 9890 2248",
+  "website": "http://vellairpro.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.5,
+  "reviews": 41,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's VELLAIRPRO Air Conditioning & Refrigeration. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "ducted",
+    "installation",
+    "service",
+    "repair",
+    "mitsubishi",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "",
+    "headings": [
+      "MAINTENANCE-SERVICE- REPAIR SPECIALIST"
+    ],
+    "text": "HOME A/C SERVICES AIR CON & FAQ's CLIENT REVIEWS & TESTIMONIALS REFRIGERATION & FAQ's Payment Options Mitsubishi Electric ASP Image Gallery Pensioner Discounts News & Updates { GOLD LICENCE 19610C vellairpro air=\"\" conditioning=\"\" &=\"\" refrigeration=\"\" repair=\"\" service MAINTENANCE-SERVICE- REPAIR SPECIALIST ARC Tick Approved Licence AU06200 | Airah Member RESIDENTIAL COMMERCIAL INDUSTRIAL ALL TECHNICIANS HAVE A MINIMUM 21 YEARS TRADESMAN EXPERIENCE See our \" Client Reviews/Testimonials\" SAME OR NEXT DAY SERVICE-SYDNEY LOCATIONS 0418602248 to speak to our lead technician Brett or brettv@vellairpro.com.au Our Core Business Value Added Options We also Offer Expert Servicing, Repairs & Maintenance ALL types of Heating, Ventilation & Air Conditioning systems. Residential Split & Ducted System Commercial Ducted & Split, HVAC Plant & Chillers. Expert Servicing Repair & Maintenance of Commercial Refrigeration Bar, Display & Bottle Fridge Let us package your needs including Air Conditioning & Refrigeration. Facilities Maintenance & Repairs- Single source efficiency & availability. Energy Savings maintained during Planned Preventative Maintenance (PPM) Once off or ongoing Fine Tuning and Recommissioning of equipment to deliver optimal efficiency and Savings Identifying areas where your business uses its energy. Plant Condition Audits & Reports during and post installation. Mitsubishi Electric Australia Accredited Service Provider(ASP) We have extensive experience in delivering Energy Savings . The largest consumer of electricity for any building is Air-conditioning & Refrigeration . Research has shown that energy used generally accounts for 60% of total energy consumption. Rising energy demand is resulting in significant increases in energy prices. Some Refrigerant Prices are increasing & becoming rare due to phase out of the most common gases currently in use. There is a proven link between effective maintenance, service & reliability. The Benefits Reliable & Prompt Breakdown Repair, Service & Maintenance that wont cost the earth. We exceed your requirements based on many years of industry experience, specialising in the services we offer."
+  }
+}

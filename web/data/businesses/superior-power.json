@@ -1,0 +1,44 @@
+{
+  "slug": "superior-power",
+  "name": "Superior Power",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Shop 3, Box 36/175 Maroondah Hwy, Ringwood VIC 3134",
+  "phone": "0403 013 229",
+  "website": "http://superiorpower.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 6,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Superior Power. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Home | Superior Power",
+    "headings": [
+      "superior power",
+      "Connect with Superior Power",
+      "Explore our services and get in touch",
+      "Our Services",
+      "HVAC Control Installation",
+      "Refrigeration System Upgrade",
+      "Control System Maintenance"
+    ],
+    "text": "Home | Superior Power top of page Home Inquiry Services Page Log In superior power Expert electrical contracting for commercial HVAC and refrigeration control systems. Request a Quote Superior Power is a trusted electrical contractor delivering high-quality electrical and control solutions across commercial, industrial, and hospitality sectors. While we are a small business, our experience and technical expertise enable us to successfully deliver projects of any size. With over 20 years of industry experience, we have built a reputation for providing reliable, innovative, and cost-effective electrical services. Our team has successfully completed hospitality renovations, major power infrastructure upgrades, commercial electrical installations, and complex control system projects. Our expertise includes: Commercial and industrial electrical installations Hospitality fit-outs and renovations Large-scale power upgrades Building Management System (BMS) design, installation, and commissioning, with over 100 successful BMS installations Refrigeration electrical installations and controls Energy efficiency and optimisation upgrades Custom electrical control system design and implementation Electrical control panel design, manufacture, and installation Single Line Diagram (SLD) design and documentation EC fan wall design, construction, installation, and commissioning At Superior Power, we pride ourselves on delivering practical engineering solutions, quality workmanship, and exceptional customer service. From concept and design through to installation, commissioning, and ongoing support, we work closely with our clients to ensure every project is completed safely, efficiently, and to the highest standard. Connect with Superior Power Expert electrical contracting for commercial HVAC and refrigeration control systems. Our technical specialists are ready to assist with your project inquiries. EMAIL info@superiorpower.com PHONE 0403013229 LOCATION Park Orchards, Vic info@superiorpower.com \u00a9 2026 Superior Power. All rights reserved. bottom of page Inquiry Services Page | Superior Power top of page Explore our services and get in touch Our Services 01. HVAC Control Installation Expert installation of advanced control systems for heating, ventilation, and air conditioning. We ensure seamless integration to optimize performance, enhance energy efficiency, and provide precise environmental management for your premises. Show more 02. Refrigeration System Upgrade Enhance your refrigeration units with modern, efficient control systems. We provide seamless upgrades to improve reliability, reduce energy consumption, and ensure optimal performance for your business operations. Show more 03. Control System Maintenance Ensure your HVAC and refrigeration control systems operate at peak performance with our proactive maintenance plans. Our expert technicians will identify and resolve potential issues before they impact your operations, ensuring system longevity and reliability. Show more bottom of page"
+  }
+}

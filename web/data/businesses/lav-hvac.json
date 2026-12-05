@@ -1,0 +1,47 @@
+{
+  "slug": "lav-hvac",
+  "name": "LAV Hvac",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "67 Elizabeth Dr, Liverpool NSW 2170",
+  "phone": "0411 784 043",
+  "website": "https://www.lavhvac.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 26,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's LAV Hvac. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Home",
+    "headings": [
+      "QUALITY YOU CAN TRUST!",
+      "ABOUT LAV HVAC PTY LTD",
+      "PROJECTS",
+      "SERVICES",
+      "CAREERS",
+      "ABOUT",
+      "CONTACTS",
+      "SERVICES",
+      "Contact Us"
+    ],
+    "text": "Home About Projects Services Careers Contacts QUALITY YOU CAN TRUST! Get a Quote ABOUT LAV HVAC PTY LTD Welcome to LAV HVAC, where we turn the heat into comfort! As your go-to air conditioning experts, we take pride in keeping your space cool and comfortable, no matter the temperature outside. With many years of experience, we've mastered the art of creating the perfect climate for your home or business. Read More PROJECTS Oran Park, Sydney Pennant Hills, Sydney Bondi, Sydney See More SERVICES LAV HVAC is a leading air conditioning company, primarily known for our expertise in catering to commercial cooling needs. Throughout our journey, we've also embraced diverse projects in the industrial and residential sectors. Our adaptable team possesses comprehensive knowledge across the spectrum of air conditioning services. Sales Service Maintenence More Services Installation CAREERS We are always looking for skilled Air Conditioning professionals to join our team. If you think you\u00e2\u0080\u0099d make a good fit, have a look at our open positions, or leave an unsolicited application. Open Positions LAV HVAC PTY LTD 67 Elizabeth Drive, Sydney, 2170 +61411784043 dusko@lavhvac.com About About Projects Services Careers Contacts ABOUT LAV HVAC PTY LTD Welcome to LAV HVAC, where we turn the heat into comfort! As your go-to air conditioning experts, we take pride in keeping your space cool and comfortable, no matter the temperature outside. With many years of experience, we've mastered the art of creating the perfect climate for your home or business. At LAV HVAC, we don't just provide air conditioning solutions; we deliver a breath of fresh, cool air. Our team of skilled professionals is dedicated to ensuring your complete satisfaction. Whether it's installation, maintenance, or repairs, we've got you covered. Our people are what make us unique. Rather than outsourcing our construction engineers from questionable outsourcing establishments, we provide them with an environment that supports professional growth. LAV HVAC PTY LTD 67 Elizabeth Drive, Sydney, 2170 +61411784043 dusko@lavhvac.com Contacts About Projects Services Careers Contacts CONTACTS We would love to hear from you! Address: 67 Elizabeth Drive, Sydney, 2170 Get in touch: Call us: +61411784043 Write to us: Dusko@lavhvac.com Career inquiries: Dusko@lavhvac.com LAV HVAC PTY LTD 67 Elizabeth Drive, Sydney, 2170 +61411784043 dusko@lavhvac.com Services About Projects Services Careers Contacts SERVICES LAV HVAC PTY LTD specializes in commercial air conditioning work but boasts a wide portfolio covering also industrial and residential projects. Sales Air Conditioning Sales Discover the Perfect Cooling Solution At LAV HVAC PTY LTD, we offer a wide range of air conditioning units designed to keep you cool and comfortable in any setting. Our expert team is here to help you find the ideal cooling solution for your home or business. HVAC Services At LAV HVAC, we are your trusted partner for all things HVAC. Our wide range of professional services ensures your comfort and peace of mind, year-round. Whether you need installation, maintenance, or repairs, our expert technicians have you covered. HVAC Maintenance Regular maintenance is the key to preserving the efficiency and longevity of your HVAC system. Our scheduled maintenance services are designed to prevent issues, improve energy efficiency, and extend the life of your equipment. HVAC Installation Our team specializes in the seamless installation of heating, ventilation, and air conditioning systems. We'll help you choose the right system for your needs and ensure it's installed efficiently, so you can enjoy optimal comfort in your space. Contact Us Get in touch with our consultants today to make your construction dream a reality. Contact Us LAV HVAC PTY LTD 67 Elizabeth Drive, Sydney, 2170 +61411784043 dusko@lavhvac.com"
+  }
+}

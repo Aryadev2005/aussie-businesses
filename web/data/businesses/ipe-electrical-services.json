@@ -1,0 +1,47 @@
+{
+  "slug": "ipe-electrical-services",
+  "name": "IPE Electrical Services",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Unit 18/5 Scanlon Dr, Epping VIC 3076",
+  "phone": "(03) 9717 0237",
+  "website": "http://www.ipeelectrical.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 33,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's IPE Electrical Services. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Home",
+    "headings": [
+      "",
+      "Emergency?",
+      "General Electrical",
+      "Commercial Electrical",
+      "Air con",
+      "CCTV",
+      "Electricians Melbourne",
+      "Servicing Greater Melbourne",
+      "Contact Information",
+      "Get In Touch"
+    ],
+    "text": "Home Book Now Call Us: 03 9717 0237 Menu Home About Services General Electrical Commercial Electrical Air con CCTV Alarms Testimonials Contact Emergency? Call our team to discuss, free quote. Get A Quote General Electrical In this high-tech world, the days of DIY electrical repairs are over. To maintain the safety of y... Learn more Commercial Electrical IPE Electrical has an abundance of experience within commercial settings and is ready to assist w... Learn more Air con At IPE Electrical our qualified tradespeople can also install and maintain your air conditioning ... Learn more CCTV At IPE Electrical we understand that protecting your family or business is at the forefront of yo... Learn more Electricians Melbourne We are an electrical service company servicing the greater Melbourne for the last 15 years We specialise in new homes from underground to handover and pride ourselves on service. read more Servicing Greater Melbourne Our prices are competitive however our edge is to provide greater customer care in terms of service and efficiency. All work is fully guaranteed with excellent tradespeople on all jobs, who are highly dedicated to customer satisfaction. We pride ourselves on punctuality, quality, cost and building lasting relationships that lead to good business over long periods of time. read more Contact Information Service all of Melbourne Call Us: 03 9717 0237 \uf09a Get In Touch info@ipeelectrical.com.au \u00a9. All rights reserved. Web Design Armadale"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "mx-heating-cooling",
+  "name": "MX Heating & Cooling",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Melbourne",
+  "address": "Unit 11/28-31 Industrial Pl, Breakwater VIC 3219",
+  "phone": "0400 532 783",
+  "website": "http://mxheatingandcooling.com.au/",
+  "ownerFirstName": "Matt",
+  "rating": 5.0,
+  "reviews": 107,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Matt from MX Heating & Cooling. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service",
+    "repair",
+    "commercial"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "MX Heating & Cooling | Geelong",
+    "headings": [
+      "HEATING & COOLING",
+      "air conditioning services",
+      "our services",
+      "who we work with",
+      "TESTIMONIALS",
+      "Contact Us Now"
+    ],
+    "text": "MX Heating & Cooling | Geelong top of page call for a free quote: 0400 532 783 MX HEATING & COOLING HOME SERVICES REVIEWS CONTACT More... Use tab to navigate through the menu items. HEATING & COOLING air conditioning services ENQUIRE our services MX Heating & Cooling delivers high-quality installations, service and repairs on all air conditioning and heating equipment across Melbourne, Geelong, Bellarine Peninsula and the Surf Coast. Services & Repairs 10+ years of industry experience to correctly and efficiently diagnose and repair any issues within your heating and cooling systems. System Installation High quality custom design and installation of all heating and cooling systems - both commercial and residential. Preventative Maintenance Scheduled maintenance services to ensure longevity and efficient operation of your systems. Services who we work with TESTIMONIALS \"Matt just installed a challenging major upgrade of my heating and cooling system. They were always looking for the best solution. In short, they delivered what others wouldn't even consider. They were very efficient and provided exceptionally high-quality workmanship I would highly recommend them.\" Stephen S, Richmond Contact Us Now Call us, email us or simply fill in the form below and we'll get back to you ASAP! Like us on Facebook! Contact 0400 532 783 matt@mxheatingandcooling.com hamish@mxheatingandcooling.com ARC: AU47165 VBA: 118202 ABN: 77 545 301 600 Designed & created by Webi Creative. bottom of page"
+  }
+}

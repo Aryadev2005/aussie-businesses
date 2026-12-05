@@ -1,0 +1,41 @@
+{
+  "slug": "bloomin-bren-s-garden-care",
+  "name": "Bloomin\u2019 Bren\u2019s Garden Care",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Melbourne",
+  "address": "Chirnside St, Kingsville VIC 3012",
+  "phone": "0423 105 510",
+  "website": "http://www.bloominbrens.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 5,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Bloomin\u2019 Bren\u2019s Garden Care. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "hedge",
+    "garden maintenance"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Home | Bloomin' Bren's Garden Care",
+    "headings": [
+      "Bloomin\u2019 Bren\u2019s Garden Care",
+      "Reliable local garden care. Done properly.",
+      "Services",
+      "Contact Us"
+    ],
+    "text": "Home | Bloomin' Bren's Garden Care Home About Contact 0423 105 510 Home About Contact 0423 105 510 Bloomin\u2019 Bren\u2019s Garden Care Reliable local garden care. Done properly. Structured, professional garden maintenance for homes across Kingsville, Yarraville and surrounds. Request a Quote Services Garden tidy-ups - large and small Lawn mowing & edging Hedge trimming & pruning Pressure cleaning Gutter & spider web cleaning Green waste removal Outdoor handyman tasks Contact Us Thank you! Your enquiry has been sent successfully. Phone 0423 105 510 Email bren@bloominbrens.com.au ABN 82521341578 Bloomin' Bren's Garden Care \u00a9 2026. All rights reserved"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "avatar-airconditioning-and-electrical-services",
+  "name": "Avatar AirConditioning And Electrical Services",
+  "niche": "aircon",
+  "nicheLabel": "air conditioning",
+  "city": "Sydney",
+  "address": "Novara Cres, Como NSW 2226",
+  "phone": "0428 900 336",
+  "website": "https://avatarairconditioning.com/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 14,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Heating Service",
+    "deal": "a reverse-cycle service and filter clean for $129 (normally $190)",
+    "hook": "get the reverse-cycle ready for heating before the cold nights"
+  },
+  "sms": "Hi {first_name}, it's Avatar AirConditioning And Electrical Services. Get the reverse-cycle ready for heating before the cold nights. For past customers we're doing a reverse-cycle service and filter clean for $129 (normally $190). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 350,
+  "services": [
+    "installation",
+    "service"
+  ],
+  "suggestedQuestions": [
+    "How much to install a split system?",
+    "Can you service my ducted aircon?",
+    "Which brands do you install?"
+  ],
+  "knowledge": {
+    "title": "Avatar Air | Air Conditioning Installation & Service Sydney",
+    "headings": [
+      "Avatar Air | Air Conditioning Installation & Service Sydney",
+      "Air Conditioning  & Electrical Experts"
+    ],
+    "text": "Avatar Air | Air Conditioning Installation & Service Sydney Home Pricing Further Information Frequently Asked Questions Call Us Now Close modal Home Pricing Further Information Frequently Asked Questions Call Us Now Close modal Avatar Air | Air Conditioning Installation & Service Sydney Air Conditioning & Electrical Experts Sutherland Shire born and bred, we\u2019re two lifelong mates committed to quality workmanship, honest service and genuine customer relationships. Aircon Blake - 0428 900 336 Electrcial Josh 0424 121 121 Contact Us Close modal Email Us at: avataraircon@gmail.com joshavatarelectrical@gmail.com Locate Us at: Cronulla/Sutherland shire \u00a9 All Rights Reserved. \u00a9 All Rights Reserved. Close modal Home Pricing Further Information Frequently Asked Questions Close modal Home Pricing Further Information Frequently Asked Questions"
+  }
+}

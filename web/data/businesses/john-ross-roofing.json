@@ -1,0 +1,39 @@
+{
+  "slug": "john-ross-roofing",
+  "name": "John Ross Roofing",
+  "niche": "roofer",
+  "nicheLabel": "roofing",
+  "city": "Sydney",
+  "address": "15 Sunshine Parade, Peakhurst Heights NSW 2210",
+  "phone": "0403 622 575",
+  "website": "http://johnrossroofing.com.au/",
+  "ownerFirstName": "",
+  "rating": 4.9,
+  "reviews": 28,
+  "season": "autumn",
+  "offer": {
+    "name": "Pre-Winter Roof & Gutter Check",
+    "deal": "a full roof inspection plus gutter clean for $199 (normally $320)",
+    "hook": "catch cracked tiles and blocked gutters before the winter rain"
+  },
+  "sms": "Hi {first_name}, it's John Ross Roofing. Catch cracked tiles and blocked gutters before the winter rain. For past customers we're doing a full roof inspection plus gutter clean for $199 (normally $320). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 600,
+  "services": [
+    "gutter",
+    "leak"
+  ],
+  "suggestedQuestions": [
+    "Can you check a leak this week?",
+    "Do you do Colorbond roofs?",
+    "How much is a roof restoration?"
+  ],
+  "knowledge": {
+    "title": "John Ross Roofing",
+    "headings": [
+      "John Ross Roofing",
+      "Free quote.",
+      "Fully licensed and insured."
+    ],
+    "text": "John Ross Roofing Home Contact Home Contact John Ross Roofing Free quote. Fully licensed and insured. Assisting all throughout Sydney. \u2018John Ross Roofing\u2019 is a Sydney based, family run roofing company with a focus on competence and prowess in all forms of roofing. From leaky gutters to new builds, \u2018John Ross Roofing\u2019 promises proficiency and protection. Close modal A free quote is given accurately and professionally with no hidden charges and we aim to have the job done within 2 weeks of quote given. Contact Us Phone Close modal Email Close modal Close modal Home Contact Close modal Home Contact"
+  }
+}

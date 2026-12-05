@@ -38,11 +38,7 @@ export async function POST(req: Request) {
   const lastUser = [...messages].reverse().find((m) => m.role === "user");
   if (!lastUser) return Response.json({ error: "No question" }, { status: 400 });
 
-  const hasGateway = !!process.env.AI_GATEWAY_API_KEY || !!process.env.VERCEL_OIDC_TOKEN;
-  if (!hasGateway) {
-    return Response.json({ reply: keywordAnswer(b, lastUser.content), mode: "keyword" });
-  }
-
+  // On Vercel, AI Gateway authenticates per request (OIDC), so just try it and fall back on any error.
   try {
     const { text } = await generateText({
       model: process.env.CHAT_MODEL || "openai/gpt-4o-mini",

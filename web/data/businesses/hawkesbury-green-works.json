@@ -1,0 +1,41 @@
+{
+  "slug": "hawkesbury-green-works",
+  "name": "Hawkesbury green works",
+  "niche": "landscaper",
+  "nicheLabel": "landscaping",
+  "city": "Sydney",
+  "address": "826 Comleroy Rd, Kurrajong NSW 2758",
+  "phone": "0476 111 151",
+  "website": "https://hawkesburygreenworks.com.au/",
+  "ownerFirstName": "",
+  "rating": 5.0,
+  "reviews": 10,
+  "season": "autumn",
+  "offer": {
+    "name": "Autumn Garden Reset",
+    "deal": "an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420)",
+    "hook": "get the garden sorted before winter slows everything down"
+  },
+  "sms": "Hi {first_name}, it's Hawkesbury green works. Get the garden sorted before winter slows everything down. For past customers we're doing an autumn garden tidy, hedge trim and mulch top-up for $299 (normally $420). Reply YES and we'll lock in a time. Reply STOP to opt out.",
+  "avgJobValue": 450,
+  "services": [
+    "lawn",
+    "planting",
+    "garden maintenance"
+  ],
+  "suggestedQuestions": [
+    "Do you service my suburb?",
+    "How much for a garden tidy?",
+    "Do you do paving or retaining walls?"
+  ],
+  "knowledge": {
+    "title": "Home | Hawkesbury Green Works, Gardening, Mowing, Landscaping in Kurrajong, Richmond, Windsor areas",
+    "headings": [
+      "Your local garden experts",
+      "Let us garden for you!",
+      "Services we provide",
+      "Contact Us"
+    ],
+    "text": "Home | Hawkesbury Green Works, Gardening, Mowing, Landscaping in Kurrajong, Richmond, Windsor areas Intro Banner About Services Contact 0476 111 151 Intro Banner About Services Contact 0476 111 151 Your local garden experts With over 20 years of experience in the industry, we are committed to providing outstanding service. Your Local Garden Care & Landscaping Experts \ud83c\udf3f Lawn Mowing \ud83c\udf3f Hedging & Pruning \ud83c\udf3f Planting & Garden Beds \ud83c\udf3f Rock Gardens & Features \ud83c\udf3fWeed Control \ud83d\udccd Serving Kurrajong & Hawkesbury \ud83d\udc9a Seniors Discounts \ud83c\udf10Affordable Rates for Regular Services \ud83d\udcde Call us today for a free quote- 0476 111 151 Let us garden for you! Whether you need mowing, weeding, hedging, planting or other garden maintenance, no job is too small. We are located in Kurrajong, serve the Hawesbury area and have the expertise and resources to get the job done. We are reliable, affordable and offer discounts for regular mowing/maintenance. Thank you for considering Hawkesbury Green Works - we look forward to serving you. Services we provide We offer a full range of gardening, landscaping and yard maintenance services. No job is too small. Specialising in mowing, weeding, hedging, rocks & retaining, spraying, gardening & landscaping. Discounrs for regular services, domestic and commercial. Let us take the hard work out of gardening so you have more time to do the things you love! Contact Us Thank you! Your enquiry has been sent successfully. Address Kurrajong NSW 2758, Australia Phone 0476 111 151 Email info@hawkesburygreenworks.com.au ABN 75427857104 Hawkesbury Green Works \u00a9 2026. All rights reserved"
+  }
+}
